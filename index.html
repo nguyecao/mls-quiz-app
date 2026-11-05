@@ -1761,8 +1761,8 @@ window.QUIZ_BANKS = [];
     var q = state.questions.find(function(qq){ return String(qq.id) === String(qId); });
     if (!q) return;
     clearAnswer(q.id);
-    // clear filters so the question is guaranteed to be reachable, regardless of the current view
-    state.filterChapter = "All";
+    // switch to the question's own chapter (all topics in it) so it is guaranteed to be reachable
+    state.filterChapter = q.chapter || "General";
     state.filterSection = "All";
     state.flaggedOnly = false;
     state.shuffleActive = false;
