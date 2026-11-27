@@ -1,4 +1,4 @@
-// MedLab Boards — default question bank (Hematology, Hemostasis & Coagulation, Urinalysis & Body Fluids, Immunology, Clinical Chemistry, Microbiology)
+// MedLab Boards — default question bank (Hematology, Hemostasis & Coagulation, Urinalysis & Body Fluids, Immunology, Clinical Chemistry, Microbiology, Blood Banking)
 // Schema: { id, section, chapter, question, options: [4 strings], answer: "A"-"D", explanation, image? (data URI), table? { rows: [[header cells],[row cells],...], note? }, explanationTables? [ same shape as table ] }
 // In a question, {{table}} marks where its table appears within the question text; in an explanation, each {{table}} is replaced in order by the next explanationTables entry.
 window.QUIZ_DEFAULT_QUESTIONS = [
@@ -26216,5 +26216,3458 @@ window.QUIZ_DEFAULT_QUESTIONS = [
     ],
     "answer": "C",
     "explanation": "Although infection with S. stercoralis may have been acquired in Central America many years before, the patient may have remained asymptomatic while the infection was maintained at a low level in the body via the autoinfective portion of the life cycle. As the patient became more immunosuppressed (steroids), the life cycle began to reactivate with penetration of the larvae through the intestinal wall (abdominal pain) and larval migration through the lungs (pneumonia), and the patient may have presented with evidence of sepsis (often with gram-negative bacteria carried with the larvae as they penetrate the intestinal wall). In patients who become immunosuppressed, the life cycle of Strongyloides may be reactivated, and this results in serious illness (e.g., hyperinfection syndrome, disseminated disease); this can occur many years after the initial infection and after the patient has left the endemic area."
+  },
+  {
+    "id": 1792,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "What type of serological testing does the blood bank technologist perform when determining the blood group of a patient?",
+    "options": [
+      "Genotyping",
+      "Phenotyping",
+      "Both genotyping and phenotyping",
+      "Polymerase chain reaction"
+    ],
+    "answer": "B",
+    "explanation": "Phenotyping, or the physical expression of a genotype, is the type of testing routinely performed in the blood bank. An individual, for example, may have the AO genotype but phenotypes as group A."
+  },
+  {
+    "id": 1793,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "If anti-K reacts 3+ with a donor cell with a genotype KK and 2+ with a Kk cell, the antibody is demonstrating:",
+    "options": [
+      "Dosage",
+      "Linkage disequilibrium",
+      "Homozygosity",
+      "Heterozygosity"
+    ],
+    "answer": "A",
+    "explanation": "Dosage is defined as an antibody reacting stronger with homozygous cells (e.g., KK) than with heterozygous cells (e.g., Kk). In addition to Kell, dosage effect is seen commonly with antigens M, N, S, s, Fyᵃ, Fyᵇ, Jkᵃ, Jkᵇ, and the antigens of the Rh system."
+  },
+  {
+    "id": 1794,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Carla expresses the blood group antigens Fyᵃ, Fyᵇ, and Xgᵃ. James shows expressions of none of these antigens. What factor(s) may account for the absence of these antigens in James?",
+    "options": [
+      "Gender",
+      "Race",
+      "Gender and race",
+      "Medication"
+    ],
+    "answer": "C",
+    "explanation": "The frequency of Duffy antigens Fyᵃ and Fyᵇ varies with race. The Fy(a-b-) phenotype occurs in almost 70% of African Americans and is very rare in whites. Xgᵃ antigen is X-linked and, therefore, expressed more frequently in women (who may inherit the antigen from either parent) than in men."
+  },
+  {
+    "id": 1795,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Which of the following statements is true?",
+    "options": [
+      "An individual with the BO genotype is homozygous for B antigen",
+      "An individual with the BB genotype is homozygous for B antigen",
+      "An individual with the OO genotype is heterozygous for O antigen",
+      "An individual with the AB phenotype is homozygous for A and B antigens"
+    ],
+    "answer": "B",
+    "explanation": "An individual having the BB genotype has inherited the B gene from both parents and, therefore, is homozygous for B antigen."
+  },
+  {
+    "id": 1796,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Which genotype is heterozygous for C?",
+    "options": [
+      "DCe/dce",
+      "DCE/DCE",
+      "Dce/dce",
+      "DCE/dCe"
+    ],
+    "answer": "A",
+    "explanation": "The genotype DCe/dce contains one C and one c gene and is heterozygous for C and c antigens."
+  },
+  {
+    "id": 1797,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Which genotype(s) will give rise to the Bombay phenotype?",
+    "options": [
+      "HH only",
+      "HH and Hh",
+      "Hh and hh",
+      "hh only"
+    ],
+    "answer": "D",
+    "explanation": "The Bombay phenotype will be expressed only when no H substance is present. The Oh type is expressed by the genotype hh. Bombay phenotypes produce naturally occurring anti-H, and their serum agglutinates group O red blood cells (RBCs) in addition to RBCs from persons who are groups A, B, and AB."
+  },
+  {
+    "id": 1798,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Meiosis in cell division is limited to the ova and sperm producing four gametes containing what complement of DNA?",
+    "options": [
+      "1N",
+      "2N",
+      "3N",
+      "4N"
+    ],
+    "answer": "A",
+    "explanation": "Meiosis involves two nuclear divisions in succession resulting in four gametocytes, each containing half the number of chromosomes found in somatic cells or 1N."
+  },
+  {
+    "id": 1799,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "A cell that is not actively dividing is said to be in:",
+    "options": [
+      "Interphase",
+      "Prophase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "answer": "A",
+    "explanation": "Interphase is the stage in between cell divisions. The cell is engaged in metabolic activity. Chromosomes are not clearly discerned; however, nucleoli may be visible."
+  },
+  {
+    "id": 1800,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Which of the following describes the expression of most blood group antigens?",
+    "options": [
+      "Dominant",
+      "Recessive",
+      "Codominant",
+      "Corecessive"
+    ],
+    "answer": "C",
+    "explanation": "The inheritance of most blood group genes is codominant, meaning that no gene or allele is dominant over another. For example, a person who is group AB expresses both the A and B antigen on his or her RBCs."
+  },
+  {
+    "id": 1801,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "What blood type is not possible for an offspring of an AO and BO mating?",
+    "options": [
+      "AB",
+      "A or B",
+      "O",
+      "All are possible"
+    ],
+    "answer": "D",
+    "explanation": "A mating between AO and BO persons can result in an offspring with blood type A, B, AB, or O."
+  },
+  {
+    "id": 1802,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "The alleged father of a child in a disputed case of paternity is blood group AB. The mother is group O, and the child is group O. What type of exclusion is this?",
+    "options": [
+      "Direct/primary/first order",
+      "Probability",
+      "Random",
+      "Indirect/secondary/second order"
+    ],
+    "answer": "D",
+    "explanation": "An indirect/secondary/second order, exclusion occurs when a genetic marker is absent in the child but should have been transmitted by the alleged father. In this case, either A or B should be present in the child."
+  },
+  {
+    "id": 1803,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "If the frequency of gene Y is 0.4 and the frequency of gene Z is 0.5, one would expect that they should occur together 0.2 (20%) of the time. In actuality, they are found together 32% of the time. This is an example of:",
+    "options": [
+      "Crossing over",
+      "Linkage disequilibrium",
+      "Polymorphism",
+      "Chimerism"
+    ],
+    "answer": "B",
+    "explanation": "Linkage disequilibrium is a phenomenon in which alleles situated in close proximity on a chromosome associate with one another more than would be expected from individual allelic frequencies."
+  },
+  {
+    "id": 1804,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "In the Hardy-Weinberg formula, p² represents:",
+    "options": [
+      "The heterozygous population of one allele",
+      "The homozygous population of one allele",
+      "The recessive allele",
+      "The dominant allele"
+    ],
+    "answer": "B",
+    "explanation": "In the Hardy-Weinberg formula (p² + 2pq + q²), p² and q² represent homozygous expressions, and 2pq represents heterozygous expression. This formula is used in population genetics to determine the frequency of different alleles."
+  },
+  {
+    "id": 1805,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "In this type of inheritance, the father carries the trait on his X chromosome. He has no sons with the trait because he passed his Y chromosome to his sons; however, all his daughters will express the trait.",
+    "options": [
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "X-linked dominant",
+      "X-linked recessive"
+    ],
+    "answer": "C",
+    "explanation": "In X-linked dominant inheritance, there is absence of male-to-male transmission because a male passes his Y chromosome to all of his sons and his single X chromosome to all his daughters. All daughters who inherit the affected gene will express the trait. An example of this type of inheritance is the Xgᵃ blood group."
+  },
+  {
+    "id": 1806,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Why do immunoglobulin M (IgM) antibodies, such as those formed against ABO antigens, have the ability to directly agglutinate RBCs and cause visible agglutination?",
+    "options": [
+      "IgM antibodies are larger molecules and have the ability to bind more antigen",
+      "IgM antibodies tend to clump together more readily to bind more antigen",
+      "IgM antibodies are found in greater concentrations than IgG antibodies",
+      "IgM antibodies are not limited by subclass specificity"
+    ],
+    "answer": "A",
+    "explanation": "An IgM molecule has the potential to bind up to 10 antigens compared with a molecule of IgG, which can bind only two."
+  },
+  {
+    "id": 1807,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Which of the following enhancement mediums decreases the zeta potential, allowing antibody and antigen to come closer together?",
+    "options": [
+      "Low ionic strength solution (LISS)",
+      "Polyethylene glycol",
+      "Polybrene",
+      "Dithiothreitol-papain (ZZAP)"
+    ],
+    "answer": "A",
+    "explanation": "LISS contains a reduced concentration of NaCl (0.2%) and results in a reduction in charged ions within the ionic cloud, decreasing the zeta potential and facilitating antigen–antibody interaction."
+  },
+  {
+    "id": 1808,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "This type of antibody response is analogous to an anamnestic antibody reaction.",
+    "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Anaphylactic"
+    ],
+    "answer": "B",
+    "explanation": "An anamnestic response is a secondary immune response in which memory lymphocytes respond rapidly to foreign antigen in producing specific antibody. The antibodies are IgG and are produced at lower doses of antigen than in the primary response."
+  },
+  {
+    "id": 1809,
+    "section": "Genetics and Immunology of Blood Groups",
+    "chapter": "Blood Banking",
+    "question": "Which antibodies to a component of complement are contained in the rabbit polyspecific anti-human globulin (AHG) reagent for detection of in vivo sensitization?",
+    "options": [
+      "Anti-IgG and anti-C3a",
+      "Anti-IgG and anti-C3d",
+      "Anti-IgG and anti-IgM",
+      "All of these options"
+    ],
+    "answer": "B",
+    "explanation": "In the direct antiglobulin test (DAT), rabbit polyspecific antisera contains both an anti-human IgG component and an antibody against the C3d component of complement."
+  },
+  {
+    "id": 1810,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which of the following distinguishes the A₁ blood group from the A₂ blood group?",
+    "options": [
+      "A₂ antigen will not react with anti-A, A₁ will react strongly (4+)",
+      "An A₂ person may form anti-A₁; an A₁ person will not form anti-A₁",
+      "An A₁ person may form anti-A₂, an A₂ person will not form anti-A₁",
+      "A₂ antigen will not react with anti-A from a nonimmunized donor; A₁ will react with any anti-A"
+    ],
+    "answer": "B",
+    "explanation": "The group A₁ comprises both A₁ and A antigens. Anti-A will react with both A₁- and A₂-positive RBCs. A person who is group A₂ may form anti-A₁, but an A₁ person will not form anti-A₁ (which would cause autoagglutination)."
+  },
+  {
+    "id": 1811,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A patient’s serum is incompatible with O cells. The patient RBCs give a negative reaction to anti-H lectin. What is the most likely cause of these results?",
+    "options": [
+      "The patient may be a subgroup of A",
+      "The patient may have an immunodeficiency",
+      "The patient may be a Bombay phenotype individual",
+      "The patient may have developed alloantibodies"
+    ],
+    "answer": "C",
+    "explanation": "Bombay phenotype is the only ABO phenotype incompatible with O cells. The RBCs of a Bombay phenotype individual show a negative reaction to anti-H because the cells contain no H substance."
+  },
+  {
+    "id": 1812,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What antibodies are formed by a Bombay phenotype individual?",
+    "options": [
+      "Anti-A and anti-B",
+      "Anti-H",
+      "Anti-A,B",
+      "Anti-A, B, and H"
+    ],
+    "answer": "D",
+    "explanation": "A Bombay phenotype individual does not express A, B, or H antigens; therefore, anti- A, -B, and -H are formed. Because a Bombay phenotype individual has three antibodies, the only compatible blood must be from another Bombay phenotype donor."
+  },
+  {
+    "id": 1813,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Acquired B antigens have been found in:",
+    "options": [
+      "Bombay phenotype individuals",
+      "Group O persons",
+      "Persons of all blood groups",
+      "Group A persons"
+    ],
+    "answer": "D",
+    "explanation": "The acquired B phenomenon is only seen in group A persons."
+  },
+  {
+    "id": 1814,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Blood is crossmatched on an A-positive person with a negative antibody screen. The patient received a transfusion of A-positive RBCs 3 years ago. The donors chosen for crossmatching were A-positive. Crossmatching was run on the automated analyzer and yielded 3+ incompatibility. How can these results be explained?",
+    "options": [
+      "The patient has an antibody to a low-frequency antigen",
+      "The patient has an antibody to a high-frequency antigen",
+      "The patient is an A₂ with anti-A₁",
+      "The patient is an A₁ with anti-A₂"
+    ],
+    "answer": "C",
+    "explanation": "The patient is likely an A₂ with anti-A₁, which is causing reactivity in the crossmatching. A negative antibody screen rules out the possibility of an antibody to a high-frequency antigen, and two donor units incompatible rules out an antibody to a low-frequency antigen."
+  },
+  {
+    "id": 1815,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A patient’s RBCs forward as group O, serum agglutinates B cells (4+) only. Your next step would be:",
+    "options": [
+      "Extend reverse typing for 15 minutes",
+      "Perform an antibody screen, including room-temperature incubation",
+      "Incubate washed RBCs with anti-A₁ and anti-A,B for 30 minutes at room temperature",
+      "Test patient’s RBCs with Dolichos biflorus"
+    ],
+    "answer": "C",
+    "explanation": "The strong 4+ reaction in reverse grouping suggests the discrepancy is in forward grouping. Incubating washed RBCs at room temperature with anti-A and anti-A,B will enhance reactions."
+  },
+  {
+    "id": 1816,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which typing results are most likely to occur when a patient has an acquired B antigen?",
+    "options": [
+      "Anti-A 4+, anti-B-3+, A₁ cells neg, B cells neg",
+      "Anti-A 3+, anti-B neg, A₁ cells neg, B cells neg",
+      "Anti-A 4+, anti-B 1+, A₁ cells neg, B cells 4+",
+      "Anti-A 4+, anti-B 4+, A₁ cells 2+, B cells neg"
+    ],
+    "answer": "C",
+    "explanation": "In forward typing, a 1+ reaction with anti-B is suspicious because of the weak reaction and the normal reverse grouping that appears to be group A. This may be indicative of an acquired antigen. In the case of an acquired B antigen, the reverse grouping is the same for a group A person. Choice A is indicative of group AB; choice B is indicative of a group A who may be immunocompromised. Choice D may be caused by a mistyping or an antibody against antigens on reverse cells."
+  },
+  {
+    "id": 1817,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which blood group has the least amount of H antigen?",
+    "options": [
+      "A₁B",
+      "A₂",
+      "B",
+      "A₁"
+    ],
+    "answer": "A",
+    "explanation": "The A₁B blood group has the least amount of H antigen. This occurs because both A and B epitopes are present on RBCs, compromising the availability of H epitopes. A₁B cells will yield weak reactions with anti-H lectin."
+  },
+  {
+    "id": 1818,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What type RBCs can be transfused to an A₂ person with anti-A₁?",
+    "options": [
+      "A only",
+      "A or O",
+      "B",
+      "AB"
+    ],
+    "answer": "B",
+    "explanation": "A person who is in need of RBC transfusion and is an A₂ with anti-A₁ can be transfused with A or O cells because the anti-A₁ is typically only reactive at room temperature."
+  },
+  {
+    "id": 1819,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What should be done if all forward and reverse ABO results as well as the autocontrol are positive?",
+    "options": [
+      "Wash the cells with warm saline, and autoadsorb the serum at 4°C",
+      "Retype the sample using a different lot number of reagents",
+      "Use polyclonal typing reagents",
+      "Report the sample as group AB"
+    ],
+    "answer": "A",
+    "explanation": "These results point to a cold autoantibody. Washing the cells with warm saline may elute the autoantibody, allowing a valid forward type to be performed. The serum should be adsorbed using washed cells until the autocontrol is negative. Then, the adsorbed serum should be used for reverse typing."
+  },
+  {
+    "id": 1820,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What should be done if all forward and reverse ABO results are negative?",
+    "options": [
+      "Perform additional testing, such as typing with anti-A₁ lectin and anti-A,B",
+      "Incubate at 22°C or 4°C to enhance weak expression",
+      "Repeat the test with new reagents",
+      "Run an antibody identification panel"
+    ],
+    "answer": "B",
+    "explanation": "All negative results may be caused by weakened antigens or antibodies. Room temperature or lower incubation temperature may enhance expression of weakened antigens or antibodies."
+  },
+  {
+    "id": 1821,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "N-acetyl-D-galactosamine is the immunodominant carbohydrate that reacts with:",
+    "options": [
+      "Arachis hypogaea",
+      "Salvia sclarea",
+      "Dolichos biflorus",
+      "Ulex europeaus"
+    ],
+    "answer": "C",
+    "explanation": "The immunodominant sugar N-acetyl-galactosamine confers A antigen specificity when present at the terminus of the type 2 precursor chain on the RBC membrane. Therefore, its presence would cause RBCs to react with anti-A₁ lectin, Dolichos biflorus."
+  },
+  {
+    "id": 1822,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A stem cell transplant recipient was retyped when she was transferred from another hospital. What is the most likely cause of the following results? {{table}}",
+    "options": [
+      "Viral infection",
+      "Alloantibodies",
+      "Immunodeficiency",
+      "Autoimmune hemolytic anemia"
+    ],
+    "answer": "C",
+    "explanation": "The transplant recipient is probably taking immunosuppressive medication to increase graft survival. This can contribute to the loss of normal blood group antibodies as well as other types of antibodies.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Result",
+          "neg",
+          "4+",
+          "neg",
+          "neg"
+        ]
+      ],
+      "note": "Forward typing: patient cells with anti-A and anti-B. Reverse typing: patient serum with A₁ cells, B cells (and O cells when listed)."
+    }
+  },
+  {
+    "id": 1823,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What reaction would be the same for an A₁ and an A₂ person?",
+    "options": [
+      "Positive reaction with anti-A₁ lectin",
+      "Positive reaction with A₁ cells",
+      "Equal reaction with anti-H",
+      "Positive reaction with anti-A,B"
+    ],
+    "answer": "D",
+    "explanation": "Anti-A,B should react positively with group A or B and any subgroup of A or B (with exception of Aₘ). An A₁ (not A₂) would react with anti-A₁ lectin; only an A₂ person with anti-A₁ would give a positive reaction with A₁ cells; an A₂ would react more strongly with anti-H than A₁."
+  },
+  {
+    "id": 1824,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A female patient at 28 weeks’ pregnancy yields the following results: {{table}} Which of the following could be causing the ABO discrepancy?",
+    "options": [
+      "Hypogammaglobulinemia",
+      "Alloantibody in patient serum",
+      "Acquired B",
+      "Weak subgroup"
+    ],
+    "answer": "B",
+    "explanation": "The patient is most likely an AB person who has formed a cold-reacting alloantibody reacting with B cells and O cells. An identification panel should be performed. An acquired B person or someone with hypogammaglobulinemia should not make antibody that would agglutinate O cells.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "A₁ cells",
+          "B cells",
+          "O cells"
+        ],
+        [
+          "Result",
+          "3+",
+          "4+",
+          "neg",
+          "1+",
+          "1+"
+        ]
+      ],
+      "note": "Forward typing: patient cells with anti-A and anti-B. Reverse typing: patient serum with A₁ cells, B cells (and O cells when listed)."
+    }
+  },
+  {
+    "id": 1825,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which condition would most likely be responsible for the following typing results? {{table}}",
+    "options": [
+      "Immunodeficiency",
+      "Masking of antigens by the presence of massive amounts of antibody",
+      "Weak or excessive antigen(s)",
+      "Impossible to determine"
+    ],
+    "answer": "C",
+    "explanation": "Excessive A substance, as may be found in some types of tumors, may be neutralizing anti-A. Weak A subgroups may fail to react with anti-A and require additional testing techniques (e.g., room-temperature incubation) before their expression is apparent.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Result",
+          "neg",
+          "neg",
+          "neg",
+          "4+"
+        ]
+      ],
+      "note": "Forward typing: patient cells with anti-A and anti-B. Reverse typing: patient serum with A₁ cells, B cells (and O cells when listed)."
+    }
+  },
+  {
+    "id": 1826,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which of the following results is most likely discrepant? {{table}}",
+    "options": [
+      "Negative B cells",
+      "Positive reaction with anti-B",
+      "Negative A₁ cells",
+      "No problem with this typing"
+    ],
+    "answer": "C",
+    "explanation": "The reverse typing should agree with the forward typing in this result. The 4+ reaction with anti-B indicates group B. A positive reaction is expected with A₁ cells in the reverse group.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Result",
+          "neg",
+          "4+",
+          "neg",
+          "neg"
+        ]
+      ],
+      "note": "Forward typing: patient cells with anti-A and anti-B. Reverse typing: patient serum with A₁ cells, B cells (and O cells when listed)."
+    }
+  },
+  {
+    "id": 1827,
+    "section": "ABO Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A 61-year-old male with a history of multiple myeloma underwent stem cell transplantation 3 years ago. The donor was O positive, and the recipient was B positive. The patient is admitted to a community hospital for fatigue and nausea. Typing results reveal the following: {{table}} How would you report this type?",
+    "options": [
+      "O positive",
+      "B positive",
+      "A positive",
+      "Undetermined"
+    ],
+    "answer": "D",
+    "explanation": "In a transplantation scenario, there are no methods to employ to solve the discrepancy. The medical laboratory scientist must rely on the patient history of donor type and recipient type and the present serological picture. Giving a B-positive recipient an O-positive transplant constitutes a minor ABO mismatch. The forward type resembles the donor. The reverse type still resembles the recipient. The ABO type reported out does not fit a pattern resulting in an undetermined type.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "Anti-A,B",
+          "Anti-D",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Result",
+          "0",
+          "0",
+          "0",
+          "4+",
+          "4+",
+          "0"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 1828,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A complete Rh typing for antigens C, c, D, E, and e revealed negative results for C, D, and E. How is the individual designated?",
+    "options": [
+      "Rh positive",
+      "Rh negative",
+      "Positive for c and e",
+      "Impossible to determine"
+    ],
+    "answer": "B",
+    "explanation": "Rh positive refers to the presence of D antigen; Rh negative refers to the absence of D antigen. These designations are for D antigen only and do not involve other Rh antigens."
+  },
+  {
+    "id": 1829,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "How is an individual with genotype Dce/dce classified?",
+    "options": [
+      "Rh positive",
+      "Rh negative",
+      "Rhnull",
+      "Total Rh"
+    ],
+    "answer": "A",
+    "explanation": "This individual has D antigen and is classified as Rh positive. Any genotype containing D antigen will be considered Rh positive."
+  },
+  {
+    "id": 1830,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "If a patient has a positive DAT, should you perform a weak D test on the cells?",
+    "options": [
+      "No, the cells are already coated with antibody",
+      "No, the cells are Rhnull",
+      "Yes, the immunoglobulin will not interfere with the test",
+      "Yes, Rh reagents are enhanced in protein media"
+    ],
+    "answer": "A",
+    "explanation": "If a person has a positive DAT, the RBCs are coated with immunoglobulin. If a test for weak D were performed, the test would yield positive results independent of the presence or absence of D antigen on the RBCs."
+  },
+  {
+    "id": 1831,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which donor unit is selected for a recipient with anti-c?",
+    "options": [
+      "r´r",
+      "R₀R₁",
+      "R₂r´",
+      "r´rʸ"
+    ],
+    "answer": "D",
+    "explanation": "The designation r’ is dCe and rʸ is dCE, neither of which contains c antigen. The other three Rh types contain c antigen and could not be used in transfusion for a person with anti-c."
+  },
+  {
+    "id": 1832,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which genotype usually shows the strongest reaction with anti-D?",
+    "options": [
+      "DCE/DCE",
+      "Dce/dCe",
+      "D–/D–",
+      "–CE/–ce"
+    ],
+    "answer": "C",
+    "explanation": "The phenotype that results from D–/D– is classified as enhanced D because it shows a stronger reaction than expected with anti-D. Such cells have a greater amount of D antigen than normal. This is thought to result from a larger quantity of precursors being available to the D genes because there is no competition from other Rh genes."
+  },
+  {
+    "id": 1833,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Why is testing for Rh antigens and antibodies different from ABO testing?",
+    "options": [
+      "ABO reactions are primarily caused by IgM antibodies and usually occur at room temperature; Rh antibodies are IgG and agglutination usually requires a 37°C incubation and enhancement media",
+      "ABO antigens are attached to receptors on the outside of the RBC and do not require any special enhancement for testing; Rh antigens are loosely attached to the RBC membrane and require enhancement for detection",
+      "Both ABO and Rh antigens and antibodies have similar structures, but Rh antibodies are configured so that special techniques are needed to facilitate binding to Rh antigens",
+      "There is no difference in ABO and Rh testing; both may be conducted at room temperature with no special enhancement needed for reaction"
+    ],
+    "answer": "A",
+    "explanation": "Detection of ABO and Rh antigens and antibodies requires different reaction conditions. ABO antibodies are naturally occurring IgM molecules and react best at room temperature. Rh antibodies are generally immune IgG molecules that result from transfusion or pregnancy. Detection may require 37°C incubation and/or enhancement techniques."
+  },
+  {
+    "id": 1834,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Testing reveals a weak D that reacts 1+ after indirect antiglobulin testing (IAT). How is this result classified?",
+    "options": [
+      "Rh-positive",
+      "Rh-negative, Du positive",
+      "Rh-negative",
+      "Rh-positive, Du positive"
+    ],
+    "answer": "A",
+    "explanation": "Blood tested for weak D that shows 1+ reaction after IAT is classified as Rh positive. The weak D designation is not noted in the reporting of the result."
+  },
+  {
+    "id": 1835,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What is one possible genotype for a patient who develops anti-C antibody?",
+    "options": [
+      "R¹r",
+      "R¹R¹",
+      "r’r",
+      "rr"
+    ],
+    "answer": "D",
+    "explanation": "Only rr (dce/dce) does not contain C antigen. A person will form alloantibodies only to the antigens he or she lacks."
+  },
+  {
+    "id": 1836,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A patient developed a combination of Rh antibodies: anti-C, anti-E, and anti-D. Can compatible blood be found for this patient?",
+    "options": [
+      "It is almost impossible to find blood lacking C, E, and D antigens",
+      "rr blood could be used without causing a problem",
+      "R₀R₀ may be used because it lacks all three antigens",
+      "Although rare, rʸr blood may be obtained from close relatives of the patient"
+    ],
+    "answer": "B",
+    "explanation": "The genotype rr (dce/dce) lacks D, C, and E antigens and would be suitable for an individual who has developed antibodies to all three antigens. This is the most common Rh-negative genotype and is found in nearly 14% of blood donors who are white."
+  },
+  {
+    "id": 1837,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A patient tests positive for weak D but also appears to have anti-D in his serum. What may be the problem?",
+    "options": [
+      "Mixup of samples or testing error",
+      "Most weak D individuals make anti-D",
+      "The problem could be caused by a disease state",
+      "A D mosaic may make antibodies to missing antigen parts"
+    ],
+    "answer": "D",
+    "explanation": "The D antigen comprises different parts designated as a mosaic. If an individual lacks parts of the antigen, he or she may make antibodies to the missing parts if exposed to the whole D antigen."
+  },
+  {
+    "id": 1838,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which offspring is not possible from a mother who is R¹R² and a father who is R¹r?",
+    "options": [
+      "DcE/DcE",
+      "DCe/DCe",
+      "DcE/DCe",
+      "DCe/dce"
+    ],
+    "answer": "A",
+    "explanation": "DcE/DcE (R²R²) is not possible because R² can be inherited only from the mother and is not present in the father."
+  },
+  {
+    "id": 1839,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which weak D phenotypes necessitate Rh immune globulin (RhIg) prophylaxis?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "None of the above"
+    ],
+    "answer": "D",
+    "explanation": "Weak D phenotypes 1, 2, and 3 (as well as 4) are not associated with formation of anti-D negating RhIg prophylaxis. Weak D phenotypes 5, 11, 15, 19, and 20 would require RhIg prophylaxis."
+  },
+  {
+    "id": 1840,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What antibodies could an R₁R₁ make if exposed to R₂R₂ blood?",
+    "options": [
+      "Anti-e and anti-C",
+      "Anti-E and anti-c",
+      "Anti-E and anti-C",
+      "Anti-e and anti-c"
+    ],
+    "answer": "B",
+    "explanation": "The R₁R₁ (DCe/DCe) individual does not have the E or c antigen, and could make anti-E and anti-c antibodies when exposed to R₂R₂ cells (DcE/DcE)."
+  },
+  {
+    "id": 1841,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What does the genotype —/— represent in the Rh system?",
+    "options": [
+      "Rh negative",
+      "D mosaic",
+      "Rhnull",
+      "Total Rh"
+    ],
+    "answer": "C",
+    "explanation": "A person who is Rhnull shows no Rh antigens on his or her RBCs. Loss of Rh antigens is very unlikely to happen because Rh antigens are integral parts of the RBC membrane. The Rhnull phenotype can result from either genetic suppression of the Rh genes or inheritance of amorphic genes at the Rh locus."
+  },
+  {
+    "id": 1842,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "What techniques are necessary for weak D testing?",
+    "options": [
+      "Saline + 22°C incubation",
+      "Albumin or LISS + 37°C incubation",
+      "Saline + 37°C incubation",
+      "37°C incubation + IAT"
+    ],
+    "answer": "D",
+    "explanation": "Weak D testing requires both 37°C incubation and the IAT procedure. Anti-D is an IgG antibody, and attachment of the D antigen is optimized at warmer temperatures. AHG in the IAT phase facilitates lattice formation by binding to the antigen–antibody complexes."
+  },
+  {
+    "id": 1843,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A patient types as AB and appears to be Rh positive on slide typing. What additional tests should be performed for tube typing?",
+    "options": [
+      "Rh negative control",
+      "Direct antiglobulin test",
+      "Low-protein Rh antisera",
+      "No additional testing is needed"
+    ],
+    "answer": "A",
+    "explanation": "An Rh-negative control (patient cells in saline or 6% albumin) should be run if a sample appears to be AB positive. The ABO test serves as the Rh control for other ABO types."
+  },
+  {
+    "id": 1844,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "According to the Wiener nomenclature and/or genetic theory of Rh inheritance:",
+    "options": [
+      "There are three closely linked loci, each with a primary set of allelic genes",
+      "The alleles are named R¹, R², R⁰, r, r’, r”, Rᶻ, and rʸ",
+      "There are multiple alleles at a single complex locus that determine each Rh antigen",
+      "The antigens are named D, C, E, c, and e"
+    ],
+    "answer": "C",
+    "explanation": "Wiener proposed a single-locus theory for Rh, with multiple alleles determining surface molecules that embody numerous antigens."
+  },
+  {
+    "id": 1845,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "The Wiener nomenclature for the E antigen is:",
+    "options": [
+      "hr’",
+      "hrv’",
+      "rh”",
+      "Rh₀"
+    ],
+    "answer": "C",
+    "explanation": "The Wiener designation for the E antigen is rh”. The Wiener designation hr’ denotes c, hr” denotes e, and Rh₀ is D."
+  },
+  {
+    "id": 1846,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "A physician orders 2 units of leukocyte-reduced RBCs. The patient is a 55-year-old male with anemia. He types as an AB negative, and his antibody screen is negative. There is only 1 unit of AB negative in inventory. What is the next blood type that should be given?",
+    "options": [
+      "AB positive (patient is male)",
+      "A negative",
+      "B negative",
+      "O negative"
+    ],
+    "answer": "B",
+    "explanation": "Although giving Rh-positive RBCs to an Rh-negative patient would not harm the patient in this case, because he is male, giving A negative would be the first choice. You should not expose a patient to the D antigen, if possible, and the residual anti-B in a unit of A-negative packed cells is less immunogenic than giving B or O RBCs."
+  },
+  {
+    "id": 1847,
+    "section": "Rh Blood Group System",
+    "chapter": "Blood Banking",
+    "question": "Which technology may report an Rh-weak D positive as Rh negative?",
+    "options": [
+      "Gel system",
+      "Solid phase",
+      "Tube testing",
+      "None of these options"
+    ],
+    "answer": "A",
+    "explanation": "The Gel system cannot detect a weak D phenotype because there is no washing phase in the Gel system."
+  },
+  {
+    "id": 1848,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "A patient has the Lewis phenotype Le(a-b-). An antibody panel reveals the presence of anti-Leᵃ. Another patient with the phenotype Le(a-b+) has a positive antibody screen; however, a panel reveals no conclusive antibody. Should anti-Leᵃ be considered a possibility for the patient with the Le(a-b+) phenotype?",
+    "options": [
+      "Anti-Leᵃ should be considered as a possible antibody",
+      "Anti-Leᵃ may be a possible antibody, but further studies are needed",
+      "Anti-Leᵃ is not a likely antibody because even Leᵇ individuals secrete some Leᵃ",
+      "Anti-Leᵃ may be found in saliva but not detectable in serum"
+    ],
+    "answer": "C",
+    "explanation": "Anti-Leᵃ is produced primarily by persons with the Le(a-b-) phenotype because Le(a- b+) persons still have some Leᵃ antigen present in saliva. Although Leᵃ is not present on their RBCs, Le(a-b+) persons do not form anti-Leᵃ."
+  },
+  {
+    "id": 1849,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "A medical laboratory scientist (MLS) is having great difficulty resolving an antibody mixture. One of the antibodies is anti-Leᵃ. This antibody is not clinically significant in this situation, but it needs to be removed to reveal the possible presence of an underlying antibody of clinical significance. What can be done?",
+    "options": [
+      "Perform an enzyme panel",
+      "Neutralize the serum with saliva",
+      "Neutralize the serum with hydatid cyst fluid",
+      "Use dithiothreitol (DTT) to treat the panel cells"
+    ],
+    "answer": "B",
+    "explanation": "Saliva from an individual with the Le gene contains the Leᵃ antigen. This combines with anti-Leᵃ, neutralizing the antibody. Panel cells treated with DTT (0.2M) lose reactivity with anti-K and other antibodies, but not anti-Leᵃ. Hydatid cyst fluid neutralizes anti-P₁."
+  },
+  {
+    "id": 1850,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "What type of blood should be given to an individual who has anti-Leᵇ that reacts 1+ at the IAT phase?",
+    "options": [
+      "Blood that is negative for Leᵇ antigen",
+      "Blood that is negative for both Leᵃ and Leᵇ antigens",
+      "Blood that is positive for Leᵇ antigen",
+      "Lewis antibodies are not clinically significant, so any type of blood may be given"
+    ],
+    "answer": "A",
+    "explanation": "Lewis antibodies are generally not considered clinically significant unless they react at 37°C or at the IAT phase. The antibody must be honored in this scenario due to its reactivity at the IAT phase of testing."
+  },
+  {
+    "id": 1851,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "Which of the following statements is true concerning the MN genotype?",
+    "options": [
+      "Antigens are destroyed using bleach-treated cells",
+      "Dosage effect may be seen for both M and N antigens",
+      "Both M and N antigens are impossible to detect because of cross-interference",
+      "MN is a rare phenotype seldom found in routine antigen typing"
+    ],
+    "answer": "B",
+    "explanation": "Dosage effect is the term used to describe the phenomenon of an antibody that reacts more strongly with homozygous cells than with heterozygous cells. Dosage effect is a characteristic of the genotype MN because the M and N antigens are both present on the same cell. This causes a weaker reaction than seen with RBCs of either the MM or NN genotype, which carry a greater amount of the corresponding antigen."
+  },
+  {
+    "id": 1852,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "Anti-M is sometimes found with reactivity detected at the immediate spin (IS) phase that persists in strength to the IAT phase. What is the main testing problem with a strong anti-M?",
+    "options": [
+      "Anti-M may not allow detection of a clinically significant antibody",
+      "Compatible blood may not be found for the patient with a strongly reacting anti-M",
+      "Anti-M cannot be removed from serum",
+      "Anti-M may react with the patient’s own cells, causing a positive autocontrol"
+    ],
+    "answer": "A",
+    "explanation": "Although anti-M may not be clinically significant, a strongly reacting anti-M that persists through to the IAT phase may interfere with detection of a clinically significant antibody that reacts only at IAT."
+  },
+  {
+    "id": 1853,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "A patient is suspected of having paroxysmal cold hemoglobinuria (PCH). Which pattern of reactivity is characteristic of the Donath-Landsteiner antibody, which causes this condition?",
+    "options": [
+      "The antibody attaches to RBCs at 4°C and causes hemolysis at 37°C",
+      "The antibody attaches to RBCs at 37°C and causes agglutination at the IAT phase",
+      "The antibody attaches to RBCs at 22°C and causes hemolysis at 37°C",
+      "The antibody attaches to RBCs and causes agglutination at the IAT phase"
+    ],
+    "answer": "A",
+    "explanation": "The Donath-Landsteiner antibody has anti-P specificity with biphasic activity. The antibody attaches to RBCs at 4°C and then causes the RBCs to hemolyze when warmed to 37°C."
+  },
+  {
+    "id": 1854,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "How can interfering anti-P₁ antibody be removed from a mixture of antibodies?",
+    "options": [
+      "Neutralization with saliva",
+      "Agglutination with human milk",
+      "Combination with urine",
+      "Neutralization with hydatid cyst fluid"
+    ],
+    "answer": "D",
+    "explanation": "Hydatid cyst fluid contains P₁ substance, which can neutralize anti-P₁ antibody."
+  },
+  {
+    "id": 1855,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "Which antibody is frequently seen in patients with warm autoimmune hemolytic anemia (WAIHA)?",
+    "options": [
+      "Anti-Jkᵃ",
+      "Anti-e",
+      "Anti-K",
+      "Anti-Fyᵇ"
+    ],
+    "answer": "B",
+    "explanation": "Anti-e is frequently implicated in cases of WAIHA. The corresponding antigen is characterized as high frequency in the Rh system and can mask the presence of other alloantibodies."
+  },
+  {
+    "id": 1856,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "A patient’s antibody shows strong reactions in all test phases. All screen and panel cells are positive. Serum is then tested with a cord blood cell, and the reaction is negative. What antibody is suspected?",
+    "options": [
+      "Anti-I",
+      "Anti-i",
+      "Anti-H",
+      "Anti-p"
+    ],
+    "answer": "A",
+    "explanation": "Adult cells contain mostly I antigen, and anti-I would react with all adult cells found on screen or panel cells. Cord blood cells, however, contain mostly i antigen and would test negative or only weakly positive with anti-I."
+  },
+  {
+    "id": 1857,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "Which group of antibodies is commonly found as cold agglutinins?",
+    "options": [
+      "Anti-K, anti-k, anti-Jsᵇ",
+      "Anti-D, anti-e, anti-C",
+      "Anti-M, anti-N",
+      "Anti-Fyᵃ, anti-Fyᵇ"
+    ],
+    "answer": "C",
+    "explanation": "Antibodies to the M and N antigens are IgM antibodies commonly found as cold agglutinins."
+  },
+  {
+    "id": 1858,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "Which of the following antibodies characteristically gives a refractile mixed-field appearance?",
+    "options": [
+      "Anti-K",
+      "Anti-Diᵃ",
+      "Anti-Sdᵃ",
+      "Anti-s"
+    ],
+    "answer": "C",
+    "explanation": "Anti-Sdᵃ characteristically gives a refractile mixed-field agglutination reaction in the IAT phase. The refractile characteristic is more evident under the microscope."
+  },
+  {
+    "id": 1859,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "What does the 3+3 rule ascertain?",
+    "options": [
+      "An antibody is ruled in",
+      "An antibody is ruled out",
+      "95% confidence that the correct antibody has been identified",
+      "95% confidence that the correct antibody has not been identified"
+    ],
+    "answer": "C",
+    "explanation": "The 3+3 rule ascertains correct identification of antibody at a confidence level of 95%. For this level to be met, reagent RBCs are found containing target antigen to suspected antibody that react in test phase; likewise, reagent RBCs devoid of antigen will not react in test phase."
+  },
+  {
+    "id": 1860,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "The k (Cellano) antigen is a high-frequency antigen and is found on most RBCs. How often would one expect to find the corresponding antibody?",
+    "options": [
+      "Often, because it is a high-frequency antibody",
+      "Rarely, because most individuals have the antigen and therefore would not develop the antibody",
+      "Depends on the population, because certain racial and ethnic groups show a higher frequency of anti-k",
+      "Impossible to determine without consulting regional blood group antigen charts"
+    ],
+    "answer": "B",
+    "explanation": "k antigen is found with a frequency of 99.8%; therefore, k-negative individuals are rare. Because of this, the occurrence of anti-k is also rare."
+  },
+  {
+    "id": 1861,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "Which procedure would help to distinguish between anti-e and anti-Fyᵃ in an antibody mixture?",
+    "options": [
+      "Lowering the pH of test serum",
+      "Running an enzyme panel",
+      "Using a thiol reagent",
+      "Running an LISS panel"
+    ],
+    "answer": "B",
+    "explanation": "Enzyme-treated cells will not react with Duffy antibodies. Rh antibodies react more strongly with enzyme-treated RBCs. An enzyme panel, therefore, would enhance reactivity of anti-e and destroy reactivity to anti-Fyᵃ."
+  },
+  {
+    "id": 1862,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "Which characteristics are true of all three of the following antibodies: anti-Fyᵃ, anti-Jkᵃ, and anti-K?",
+    "options": [
+      "Detected at the IAT phase; may cause hemolytic disease of the fetus and newborn (HDFN) and hemolytic transfusion reactions",
+      "Not detected with enzyme-treated cells",
+      "Requires the IAT technique for detection; usually not associated with HDFN",
+      "Enhanced reactivity with enzyme-treated cells; may cause severe hemolytic transfusion reactions"
+    ],
+    "answer": "A",
+    "explanation": "Anti-Fyᵃ, anti-Jkᵃ, and anti-K are usually detected at IAT and all may cause HDFN and transfusion reactions that may be hemolytic. Reactivity with anti-Fyᵃ is lost with enzyme-treated RBCs, but reactivity with anti-Jkᵃ is enhanced with enzyme-treated cells. Reactivity with anti-K is unaffected by enzyme-treated cells."
+  },
+  {
+    "id": 1863,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "A patient is admitted to the hospital. Medical records indicate that the patient has a history of anti-Jkᵃ. When you performed the type and screen, the type was O positive, and the screen was negative. You should:",
+    "options": [
+      "Crossmatch using units negative for Jkᵃ antigen",
+      "Crossmatch random units, since the antibody is not demonstrating",
+      "Request a new sample",
+      "Repeat the screen with enzyme-treated screening cells"
+    ],
+    "answer": "A",
+    "explanation": "The Kidd antibodies are notorious for disappearing from serum, yielding a negative result for the antibody screen. If a patient has a history of a Kidd antibody, blood must be crossmatched using antigen-negative units. If the patient is transfused with the corresponding antigen, an anamnestic response may occur with a subsequent hemolytic transfusion reaction."
+  },
+  {
+    "id": 1864,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "An MLS performs an antibody study and finds 1+ and weak positive reactions for several of the panel cells. The reactions do not fit a pattern. Several selected panels and a patient phenotype do not reveal any additional information. Serum is diluted and retested, but the same reactions persist. What type of antibody may be causing these results?",
+    "options": [
+      "Antibody to a high-frequency antigen",
+      "Antibody to a low-frequency antigen",
+      "High titer low avidity (HTLA)",
+      "Anti-human leukocyte antigen (anti-HLA)"
+    ],
+    "answer": "C",
+    "explanation": "HTLA antibodies may persist in reaction strength, even when diluted. These antibodies are directed against high-frequency antigens (e.g., Chᵃ). They are not clinically significant but, when present, are responsible for a high incidence of incompatible crossmatches."
+  },
+  {
+    "id": 1865,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "An antibody is detected in a pregnant woman and is suspected of being the cause of fetal distress. The antibody reacts at the IAT phase but does not react with DTT-treated cells. This antibody causes in vitro hemolysis. What is the most likely antibody specificity?",
+    "options": [
+      "Anti-Leᵃ",
+      "Anti-Luᵃ",
+      "Anti-Luᵇ",
+      "Anti-Xgᵃ"
+    ],
+    "answer": "C",
+    "explanation": "Of the antibodies listed, only Luᵇ is detected in the IAT phase, causes in vitro hemolysis, may cause HDFN, and does not react with DTT-treated cells."
+  },
+  {
+    "id": 1866,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "What sample is best for detecting complement-dependent antibodies?",
+    "options": [
+      "Plasma stored at 4°C for no longer than 24 hours",
+      "Serum stored at 4°C for no longer than 48 hours",
+      "Either serum or plasma stored at 20°C to 24°C no longer than 6 hours",
+      "Serum heated at 56°C for 30 minutes"
+    ],
+    "answer": "B",
+    "explanation": "Serum stored at 4°C for no longer than 48 hours preserves complement activity. Plasma is inappropriate because most anticoagulants chelate calcium needed for activation of complement. Heating the serum to 56°C destroys complement."
+  },
+  {
+    "id": 1867,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "Which antibody would not be detected by group O screening cells?",
+    "options": [
+      "Anti-N",
+      "Anti-A₁",
+      "Anti-Diᵃ",
+      "Anti-k"
+    ],
+    "answer": "B",
+    "explanation": "ABO antibodies are not detected by group O screening cells because O cells contain no A or B antigens."
+  },
+  {
+    "id": 1868,
+    "section": "Testing for Antibodies",
+    "chapter": "Blood Banking",
+    "question": "On Panel 2, which cells are homozygous for C? {{table}}",
+    "options": [
+      "1, 2, 3",
+      "1, 2, 9",
+      "3, 4, 7",
+      "7, 8, 10"
+    ],
+    "answer": "B",
+    "explanation": "On panel cells 1, 2, and 9, C antigen is present and c antigen is absent, rendering the cells homozygous for C.",
+    "table": {
+      "rows": [
+        [
+          "Cell",
+          "D",
+          "C",
+          "E",
+          "c",
+          "e"
+        ],
+        [
+          "1",
+          "+",
+          "+",
+          "0",
+          "0",
+          "+"
+        ],
+        [
+          "2",
+          "+",
+          "+",
+          "0",
+          "0",
+          "+"
+        ],
+        [
+          "3",
+          "+",
+          "0",
+          "+",
+          "+",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "+",
+          "0",
+          "+",
+          "+"
+        ],
+        [
+          "5",
+          "0",
+          "0",
+          "+",
+          "+",
+          "+"
+        ],
+        [
+          "6",
+          "0",
+          "0",
+          "0",
+          "0",
+          "+"
+        ],
+        [
+          "7",
+          "0",
+          "0",
+          "0",
+          "+",
+          "+"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "0",
+          "+",
+          "+"
+        ],
+        [
+          "9",
+          "+",
+          "+",
+          "0",
+          "0",
+          "+"
+        ],
+        [
+          "10",
+          "+",
+          "0",
+          "0",
+          "+",
+          "+"
+        ]
+      ],
+      "note": "Panel 2, Rh antigen columns only. The rest of the panel is cut off in the source PDF."
+    }
+  },
+  {
+    "id": 1869,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "SITUATION: An emergency trauma patient requires transfusion. Six units of blood are ordered stat (immediately). There is no time to draw a patient sample. O-negative blood is issued. When will compatibility testing be performed?",
+    "options": [
+      "Compatibility testing must be performed before blood is issued",
+      "Compatibility testing will be performed when a patient sample is available",
+      "Compatibility testing may be performed immediately by using donor serum",
+      "Compatibility testing is not necessary when blood is issued in emergency situations"
+    ],
+    "answer": "B",
+    "explanation": "When patient serum is available, it will be crossmatched with donor cells. Patient serum might contain antibodies against antigens on donor cells that may destroy donor cells. If an incompatibility is discovered, the problem will be reported immediately to the patient’s physician."
+  },
+  {
+    "id": 1870,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "How would autoantibodies affect compatibility testing?",
+    "options": [
+      "No effect",
+      "The DAT result would be positive",
+      "ABO, Rh, antibody screen, and crossmatching may show abnormal results",
+      "Results would depend on the specificity of autoantibody"
+    ],
+    "answer": "C",
+    "explanation": "Autoantibodies may cause positive reactions with screening cells, panel cells, donor cells, and patient cells. The DAT result will be positive; however, DAT is not included in compatibility testing."
+  },
+  {
+    "id": 1871,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "An antibody screen is reactive at the IAT phase of testing with all three cells of a three-cell screen, and the autocontrol is negative. What is a possible explanation for these results?",
+    "options": [
+      "A cold alloantibody",
+      "High-frequency alloantibody or a mixture of alloantibodies",
+      "A warm autoantibody",
+      "A cold and warm alloantibody"
+    ],
+    "answer": "B",
+    "explanation": "High-frequency alloantibodies or a mixture of alloantibodies may cause all three screening cells to be positive. A negative autocontrol would rule out autoantibodies."
+  },
+  {
+    "id": 1872,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "What does a minor crossmatch consist of?",
+    "options": [
+      "Recipient plasma and recipient RBCs",
+      "Recipient plasma and donor RBCs",
+      "Recipient RBCs and donor plasma",
+      "Donor plasma and donor RBCs"
+    ],
+    "answer": "C",
+    "explanation": "A minor crossmatch consists of recipient RBCs and donor serum or plasma."
+  },
+  {
+    "id": 1873,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "Can crossmatching be performed on October 14 using a patient sample drawn on October 12?",
+    "options": [
+      "Yes, a new sample would not be needed",
+      "Yes, but only if the previous sample has no alloantibodies",
+      "No, a new sample is needed because the 2-day limit has expired",
+      "No, a new sample is needed for each testing"
+    ],
+    "answer": "A",
+    "explanation": "Compatibility testing may be performed on a patient sample within 3 days of the scheduled transfusion; however, if the patient is pregnant or was transfused within 3 months, the sample must be less than 3 days old."
+  },
+  {
+    "id": 1874,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "A type and screen was performed on a 32-year-old woman, and the patient was typed as AB negative. There are no AB-negative units in the blood bank. What should be done?",
+    "options": [
+      "Order AB-negative units from a blood supplier",
+      "Check inventory of A-, B-, and O-negative units",
+      "Ask the patient to make a preoperative autologous donation",
+      "Nothing—the blood will probably not be used"
+    ],
+    "answer": "B",
+    "explanation": "An AB person is the universal recipient and may receive any blood type; because only a type and screen were ordered and blood may not be used, check inventory for A-, B-, and O-negative units."
+  },
+  {
+    "id": 1875,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "What ABO types may donate to any other ABO type?",
+    "options": [
+      "A negative, B negative, AB negative, O negative",
+      "O negative",
+      "AB negative",
+      "AB negative, A negative, B negative"
+    ],
+    "answer": "B",
+    "explanation": "An O-negative individual has no A or B antigens and may donate RBCs to any other ABO type."
+  },
+  {
+    "id": 1876,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "What type(s) of RBC(s) is (are) acceptable to transfuse to an O-negative patient?",
+    "options": [
+      "A negative, B negative, AB negative, or O negative",
+      "O negative",
+      "AB negative",
+      "AB negative, A negative, B negative"
+    ],
+    "answer": "B",
+    "explanation": "An O-negative individual has both anti-A and anti-B and may receive only O-negative RBCs."
+  },
+  {
+    "id": 1877,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "An MLS removed 4 units of blood from the blood bank refrigerator and placed them on the counter. A clerk was waiting to take the units for transfusion. As she checked the paperwork, she noticed that one of the units was leaking onto the counter. What should she do?",
+    "options": [
+      "Issue the unit if the RBCs appear normal",
+      "Reseal the unit",
+      "Discard the unit",
+      "Call the medical director and ask for an opinion"
+    ],
+    "answer": "C",
+    "explanation": "Leaking may indicate a broken seal or a puncture, which indicates possible contamination of the unit, even if the RBCs appear normal. The unit should be discarded."
+  },
+  {
+    "id": 1878,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "A donor was found to contain anti-K using pilot tubes from the collection procedure. How would this affect the compatibility test?",
+    "options": [
+      "The AHG major crossmatch would be positive",
+      "The IS major crossmatch would be positive",
+      "The recipient’s antibody screen would be positive for anti-K",
+      "Compatibility testing would not be affected"
+    ],
+    "answer": "D",
+    "explanation": "Compatibility testing would not be affected if the donor has anti-K in his or her serum. This is because the major crossmatch uses recipient serum and not donor serum. Other tests, such as ABO, Rh, and antibody screen on the recipient, also would not be affected."
+  },
+  {
+    "id": 1879,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "Which of the following is not a requirement for electronic crossmatching?",
+    "options": [
+      "The computer system contains logic to prevent assignment and release of ABO-incompatible blood",
+      "There are concordant results of at least two determinations of the recipient’s ABO type on record, one of which is from the current sample",
+      "Critical elements of the system have been validated on site",
+      "There are concordant results of at least one determination of the recipient’s ABO type on file"
+    ],
+    "answer": "D",
+    "explanation": "ABO determinations must be concordant on at least two occasions, including the current sample."
+  },
+  {
+    "id": 1880,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "A patient showed positive results with screening cells and 4 donor units. The patient autocontrol was negative. What is the most likely antibody?",
+    "options": [
+      "Anti-H",
+      "Anti-S",
+      "Anti-Kpᵃ",
+      "Anti-k"
+    ],
+    "answer": "D",
+    "explanation": "Anti-k (Cellano) is a high-frequency alloantibody that would react with screening cells and most donor units. The negative autocontrol rules out autoantibodies. Anti-H and anti-S are cold antibodies and anti-Kpᵃ is a low-frequency alloantibody."
+  },
+  {
+    "id": 1881,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "Screening cells and major crossmatch are positive on IS only, and the autocontrol is negative. Identify the problem.",
+    "options": [
+      "Cold alloantibody",
+      "Cold autoantibody",
+      "Abnormal protein",
+      "Antibody mixture"
+    ],
+    "answer": "A",
+    "explanation": "A cold alloantibody would show a reaction with screening cells and donor units only at the IS phase. The negative autocontrol rules out autoantibodies and abnormal protein."
+  },
+  {
+    "id": 1882,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "Six units are crossmatched. Five units are compatible, one unit is incompatible, and the recipient’s antibody screen is negative. Identify the problem:",
+    "options": [
+      "Patient may have an alloantibody to a high-frequency antigen",
+      "Patient may have an abnormal protein",
+      "Donor unit may have a positive DAT",
+      "Donor may have a high-frequency antigen"
+    ],
+    "answer": "C",
+    "explanation": "The incompatible donor unit may have an antibody coating the RBCs, or the patient may have an alloantibody to a low-frequency antigen. An alloantibody to a high- frequency antigen would agglutinate all units and screening cells."
+  },
+  {
+    "id": 1883,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "An incompatible donor unit is found to have a positive result on DAT. What should be done with the donor unit?",
+    "options": [
+      "Discard the unit",
+      "Antigen type the unit for high-frequency antigens",
+      "Wash the donor cells and use the washed cells for testing",
+      "Perform a panel on the incompatible unit"
+    ],
+    "answer": "A",
+    "explanation": "The incompatible unit may have RBCs coated with antibody and/or complement. If RBCs are sensitized, then some problem exists with the donor. Discard the unit."
+  },
+  {
+    "id": 1884,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "Screening cells, major crossmatch, and patient autocontrol are positive in all phases. Identify the problem.",
+    "options": [
+      "Specific cold alloantibody",
+      "Specific cold autoantibody",
+      "Abnormal protein or nonspecific autoantibody",
+      "Cold and warm alloantibody mixture"
+    ],
+    "answer": "C",
+    "explanation": "An abnormal protein or nonspecific autoantibody would cause antibody screen, crossmatch, and patient autocontrol to be positive. Alloantibodies would not cause a positive patient autocontrol."
+  },
+  {
+    "id": 1885,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "A panel study has revealed the presence of patient alloantibodies. What is the first step in a major crossmatch?",
+    "options": [
+      "Perform a DAT on patient cells and donor units",
+      "Antigen type patient cells and any donor cells to be crossmatched",
+      "Adsorb any antibodies from patient serum",
+      "Obtain a different enhancement medium for testing"
+    ],
+    "answer": "B",
+    "explanation": "Antigen typing or phenotyping of the patient’s cells confirms the antibody identification; antigen typing of donor cells helps ensure the crossmatch of compatible donor units."
+  },
+  {
+    "id": 1886,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "What is the disposition of a donor RBC unit that contains an antibody?",
+    "options": [
+      "The unit must be discarded",
+      "Only the plasma may be used to make components",
+      "The antibody must be adsorbed from the unit",
+      "The unit may be labeled to indicate that it contains antibody and released into inventory"
+    ],
+    "answer": "D",
+    "explanation": "The unit may be used in the general blood inventory, if it is properly labeled and only cellular elements are used."
+  },
+  {
+    "id": 1887,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "Given a situation where screening cells, major crossmatch, autocontrol, and DAT (anti-IgG) are all positive, what procedure should be performed next?",
+    "options": [
+      "Adsorption using rabbit stroma",
+      "Antigen typing of patient cells",
+      "Elution followed by a cell panel on the eluate",
+      "Selected cell panel"
+    ],
+    "answer": "C",
+    "explanation": "A positive DAT using anti-IgG indicates that antibodies are coating the patient’s cells. An eluate would be helpful to remove the antibody, followed by a cell panel to identify it."
+  },
+  {
+    "id": 1888,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "A major crossmatch and screening cells are 2+ at the IS phase, 1+ at 37°C, and negative at the IAT phase. Identify the most likely problem.",
+    "options": [
+      "Combination of antibodies",
+      "Cold alloantibody",
+      "Rouleaux",
+      "Test error"
+    ],
+    "answer": "B",
+    "explanation": "The reaction pattern fits that of a cold antibody reacting at the IS phase and of sufficient titer to persist at 37°C incubation. The reactions disappear in the IAT phase."
+  },
+  {
+    "id": 1889,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "What corrective action should be taken when rouleaux causes positive test results?",
+    "options": [
+      "Perform a saline replacement technique",
+      "Perform an autoabsorption",
+      "Run a panel",
+      "Perform an elution"
+    ],
+    "answer": "A",
+    "explanation": "Rouleaux may be dispersed or lessened by using the saline replacement technique. This involves recentrifuging the tube, then withdrawing serum and replacing it with two drops of saline. The tube is respun and examined for hemolysis."
+  },
+  {
+    "id": 1890,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "All of the following are reasons for performing an adsorption, except:",
+    "options": [
+      "Separation of mixtures of antibodies",
+      "Removal of interfering substances",
+      "Confirmation of weak antigens on RBCs",
+      "Identification of antibodies causing a positive DAT"
+    ],
+    "answer": "D",
+    "explanation": "Antibodies causing a positive DAT would be coating RBCs and would require elution, not adsorption, to identify them."
+  },
+  {
+    "id": 1891,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "How long must a recipient sample be kept in the blood bank after compatibility testing?",
+    "options": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "10 days"
+    ],
+    "answer": "C",
+    "explanation": "According to the American Association of Blood Banks (AABB) standards, the recipient sample must be kept for 7 days after compatibility testing."
+  },
+  {
+    "id": 1892,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "What is the crossmatching protocol for platelets and/or plasma?",
+    "options": [
+      "Perform a reverse grouping on donor plasma",
+      "No testing is required",
+      "Perform a reverse grouping on recipient plasma",
+      "Platelets must be HLA compatible"
+    ],
+    "answer": "B",
+    "explanation": "For transfusion of platelets and plasma, there is no required protocol for crossmatching."
+  },
+  {
+    "id": 1893,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "What are the compatibility requirements for an autologous unit?",
+    "options": [
+      "ABO and Rh typing",
+      "Type and screen",
+      "Major crossmatch",
+      "All of these options"
+    ],
+    "answer": "A",
+    "explanation": "The only requirement for transfusing an autologous unit is a check of the ABO and Rh types."
+  },
+  {
+    "id": 1894,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "A patient is typed as AB positive. Two units of blood have been ordered by the physician. Currently, the inventory shows no AB units, 10 A-positive units, 1 A-negative unit, 5 B-positive units, and 20 O-positive units. Which should be set up for the major crossmatch?",
+    "options": [
+      "A-positive units",
+      "O-positive units",
+      "B-positive units",
+      "Call another blood supplier for type-specific blood"
+    ],
+    "answer": "A",
+    "explanation": "The type chosen should be A-positive RBC units. Although all choices would be compatible, the first choice should be A-positive because this unit will contain residual plasma anti-B. Anti-B is less immunogenic than anti-A, which would be present, albeit in small amounts, in B-positive and O-positive units."
+  },
+  {
+    "id": 1895,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "Which of the following comprises an abbreviated crossmatch?",
+    "options": [
+      "ABO, Rh, and antibody screen",
+      "ABO, Rh, antibody screen, IS crossmatch",
+      "Type and screen",
+      "ABO, Rh, IS crossmatch"
+    ],
+    "answer": "B",
+    "explanation": "The abbreviated crossmatch usually consists of a type and screen and an IS crossmatch."
+  },
+  {
+    "id": 1896,
+    "section": "Compatibility Testing",
+    "chapter": "Blood Banking",
+    "question": "When may IS crossmatching be performed?",
+    "options": [
+      "When a patient is being massively transfused",
+      "When there is no history of antibodies and the current antibody screen is negative",
+      "When blood is being emergency released",
+      "When a patient has not been transfused in the past 3 months"
+    ],
+    "answer": "B",
+    "explanation": "IS crossmatching may be performed when the patient has no history of antibodies and the current antibody screen is negative."
+  },
+  {
+    "id": 1897,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "A patient had a transfusion reaction to packed RBCs. The MLS began the laboratory investigation of the transfusion reaction by assembling pre- and post-transfusion specimens and all paperwork and computer printouts. What should the MLS do next?",
+    "options": [
+      "Perform a DAT on the post-transfusion sample",
+      "Check for clerical error(s)",
+      "Repeat ABO and Rh typing of patient and donor units",
+      "Perform an antibody screen on the post-transfusion sample"
+    ],
+    "answer": "B",
+    "explanation": "Over 90% of transfusion reactions are caused by some type of clerical error. The most time-saving approach would be to check all paperwork before performing any laboratory testing."
+  },
+  {
+    "id": 1898,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "What is the pathophysiological cause surrounding anaphylactic and anaphylactoid reactions?",
+    "options": [
+      "Antibody in patient’s serum is detected 3 to 7 days after transfusion and is attached to donor RBCs",
+      "Donor plasma has reagins (IgE or IgA) that combine with allergens in patient’s plasma",
+      "Patient is deficient in IgE and develops IgE antibodies via sensitization as a result of transfusion or pregnancy",
+      "Patient is deficient in IgA and develops IgA antibodies via sensitization as a result of transfusion or pregnancy"
+    ],
+    "answer": "D",
+    "explanation": "Anaphylactic or anaphylactoid reactions are the most severe form of allergic transfusion reaction and are associated with deficient or absent IgA in the patients, allowing the formation of anti-IgA. These patients must be transfused with washed cellular products where the plasma has been removed."
+  },
+  {
+    "id": 1899,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "A patient has a hemolytic reaction to blood transfused 8 days ago. What is the most likely cause?",
+    "options": [
+      "Immediate, nonimmunologic, probably as a result of volume overload",
+      "Delayed immunologic, probably as a result of an antibody such as anti-Jkᵃ",
+      "Delayed nonimmunologic, probably as a result of iron overload",
+      "Immediate, immunologic, probably as a result of clerical error, ABO incompatibility"
+    ],
+    "answer": "B",
+    "explanation": "A transfusion reaction that occurs several days after a transfusion of blood products is probably a delayed immunologic reaction as a result of an antibody formed against donor antigens. This is a classic example of a reaction caused by an antibody, such as anti-Jkᵃ."
+  },
+  {
+    "id": 1900,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "What may be found in the serum of a person who is exhibiting signs of transfusion-related acute lung injury (TRALI)?",
+    "options": [
+      "RBC alloantibody",
+      "IgA antibody",
+      "Antileukocyte antibody",
+      "Allergen"
+    ],
+    "answer": "C",
+    "explanation": "TRALI is associated with antibodies to human leukocyte antigens or neutrophil antigens, which react with the patient’s granulocytes and cause acute respiratory insufficiency."
+  },
+  {
+    "id": 1901,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "Which type of transfusion reaction occurs in about 1% of all transfusions, results in a temperature rise of greater than 1°C above 37°C associated with blood component transfusion, and is not related to the patient’s medical condition?",
+    "options": [
+      "Immediate hemolytic",
+      "Delayed hemolytic",
+      "Febrile nonhemolytic reaction",
+      "TRALI"
+    ],
+    "answer": "C",
+    "explanation": "FNHTR is defined as a rise in temperature of greater than 1°C above 37°C, associated with transfusion and unexplained by other causes. The patient has formed antibodies to HLA, which reacted with donor cells and resulted in release of pyrogens."
+  },
+  {
+    "id": 1902,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "What would be the result of group A blood given to a group O patient?",
+    "options": [
+      "Nonimmune transfusion reaction",
+      "Immediate hemolytic transfusion reaction",
+      "Delayed hemolytic transfusion reaction",
+      "Febrile nonhemolytic transfusion reaction (FNHTR)"
+    ],
+    "answer": "B",
+    "explanation": "Group A blood given to a group O patient would cause an immediate hemolytic transfusion reaction because a group O patient has anti-A and anti-B antibodies and would destroy A cells."
+  },
+  {
+    "id": 1903,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "Patient DB received 2 units of group A-positive RBCs 2 days ago. Two days later, he developed a fever and appeared jaundiced. His blood type was A positive. A transfusion reaction workup was ordered. There were no clerical errors detected. A post-transfusion specimen was collected and a DAT performed. The DAT result was positive with monospecific anti-IgG. The plasma was also hemolyzed. An antibody screen and panel studies revealed the presence of anti-Jkᵇ in the post-transfusion specimen. The antibody screen on the pretransfusion specimen was negative. Which of the following explains the positive DAT?",
+    "options": [
+      "The donor cells had a positive DAT",
+      "The donor cells were polyagglutinable",
+      "The donor cells were likely positive for the Jkᵇ antigen",
+      "The recipient cells were likely positive for the Jkᵇ antigen"
+    ],
+    "answer": "C",
+    "explanation": "This is an example of an anamnestic reaction, where the patient was most likely exposed to the Jkᵇ antigen at some point in his life, and upon re-exposure to the antigen, the antibody titer rose to detectable levels. This resulted in positive DAT and post-transfusion antibody screen results."
+  },
+  {
+    "id": 1904,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "All of the following are part of the preliminary evaluation of a transfusion reaction, except:",
+    "options": [
+      "Check pre- and post-transfusion samples for color of serum",
+      "Perform ABO and Rh recheck",
+      "Perform DAT on the post-transfusion sample",
+      "Perform a panel on pre- and post-transfusion samples"
+    ],
+    "answer": "D",
+    "explanation": "The preliminary evaluation of a transfusion reaction includes checking the color of serum and performing ABO and Rh checks and DAT on the post-transfusion sample. A panel would not be part of the preliminary workup."
+  },
+  {
+    "id": 1905,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "A 68-year-old female diagnosed with neutropenia and inflammation of the left hand was typed as A positive and received 1 packed RBC unit. The antibody screen was negative, and crossmatch was compatible. During the transfusion, her pulse was 94, and blood pressure (BP) rose from 114/59 mm Hg to 132/64 mm Hg. Temperature rose from 37.1°C before transfusion to 37.8°C 60 minutes after starting transfusion and then to 38.3°C upon completion. A post-transfusion specimen yielded plasma that was neither hemolyzed nor icteric, and a negative DAT. Post-transfusion urinalysis showed 1+ blood and protein with 10 RBCs/high-power field (hpf) microscopically. The clerical check result was acceptable. What type of reaction most likely occurred as a result of transfusion?",
+    "options": [
+      "Allergic",
+      "Circulatory overload",
+      "Febrile nonhemolytic",
+      "Delayed hemolytic"
+    ],
+    "answer": "C",
+    "explanation": "The temperature rose from 37.1°C to 38.3°C. The DAT result was negative, and although blood was found on the urinalysis, microscopic RBCs were also found. Because intact RBCs are not caused by a transfusion reaction, the cause of hematuria was not likely transfusion related. A febrile nonhemolytic reaction is highly consistent with both symptoms and post-transfusion test results."
+  },
+  {
+    "id": 1906,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "A 92-year-old male diagnosed with anemia and episodes of frequent falling was typed as B negative and transfused with 1 unit of packed RBCs, also B negative. He had not been recently transfused, and the antibody screen was negative. During the transfusion, his temperature rose from 36.2°C to 36.4°C, his pulse from 96 to 124, respirations from 18 to 20, and BP from 127/81 mm Hg to 174/83 mm Hg. He was transfused with 205 mL before a reaction was called by the transfusionist. The post-transfusion specimen DAT result was negative, and the clerical check result was acceptable. Urinalysis showed 1+ blood with 5 RBCs microscopically. Other symptoms included tachycardia and flushing. What reaction had most likely taken place?",
+    "options": [
+      "Febrile nonhemolytic",
+      "Acute hemolytic",
+      "Anaphylactic",
+      "Volume overload"
+    ],
+    "answer": "D",
+    "explanation": "The tachycardia, increased pulse, and volume transfused before a reaction was called are consistent with volume overload. The temperature change did not meet criteria for a febrile reaction, and evidence for a hemolytic reaction is lacking."
+  },
+  {
+    "id": 1907,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "A 76-year-old female diagnosed with urosepsis was transfused with 2 units of packed RBCs. Her type was AB positive and she had a negative result on antibody screen. The units transfused were AB positive. Upon receiving the second unit, the patient became hypoxic with tachypnea. The clerical check result was acceptable, and the DAT was negative. She received 269 mL from the second unit before a reaction was called. Her temperature fell from 38°C to 36.4°C, her pulse increased from 72 to 90, and respirations rose from 35 to 41. Her BP was 110/70 mm Hg. The patient died approximately 12 hours after the reaction was called. What type of reaction was most likely present?",
+    "options": [
+      "Febrile",
+      "Symptoms not related to transfusion",
+      "Allergic",
+      "TRALI"
+    ],
+    "answer": "B",
+    "explanation": "This case emphasizes the statistic that not all causes of death are related to transfusion. The temperature dropped ruling out a febrile reaction; there was no evidence of pulmonary edema or hypotension seen with TRALI (and plasma products are more associated with TRALI compared with RBCs); and there was no sign of hives or itching, which are often associated with an allergic reaction."
+  },
+  {
+    "id": 1908,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "A 52-year-old male received 2 units of packed RBCs as an outpatient in the intravenous (IV) therapy unit. He had had a head trauma 20 years ago and was quadriplegic. He had recurrent pneumonia and hematuria as a result of removal of a Foley catheter. His blood type was A positive, with previously identified anti-Fyᵃ. There was an ABO discrepancy, in that reverse typing with reagent A₁ cells was positive. The MLS attributed this reaction to Fyᵃ antigen being present on the reagent A₁ cells. The patient also had a cold autoantibody. Two units of A-positive packed cells were crossmatched that were Fyᵃ negative and were compatible. One unit was transfused at 11:30 a.m. without incident. The second unit was transfused at 2:16 p.m. and stopped at 3:55 p.m. because of reddish brown–tinged urine found in his collection bag. A post-transfusion specimen yielded a positive DAT and plasma that was grossly hemolyzed. A prewarm crossmatch was incompatible in both the pre- and post-transfusion specimens. Anti-E and anti-c were present in the post-transfusion specimen. What reaction was most likely present?",
+    "options": [
+      "Acute hemolytic",
+      "Febrile",
+      "Allergic",
+      "TRALI"
+    ],
+    "answer": "A",
+    "explanation": "This case represents an acute hemolytic reaction where the patient had previous sensitization to E and c antigens. Given the history of anti-Fyᵃ, an assumption was made that anti-Fyᵃ was the cause of the positive reverse type with A₁ cells, even though this antibody does not react at the IS phase. This brings to light the importance of running a panel whenever the patient has a positive antibody screen, regardless of previous results. Hemoglobinuria, a positive DAT, and the hemolyzed post-transfusion specimen all are consistent with an acute hemolytic reaction."
+  },
+  {
+    "id": 1909,
+    "section": "Transfusion Reactions",
+    "chapter": "Blood Banking",
+    "question": "An 82-year-old male was admitted for renal failure. His type was B positive, and his antibody screen was negative. Two units of RBCs were ordered. The first unit was transfused at 1:00 p.m. without incident. The second was started at 4:15 p.m. and stopped at 5:12 p.m. after the nurse observed that the patient had died. Vital signs had been taken at 4:30 p.m. with no abnormalities. A transfusion reaction was called and the blood unit, tubing, and paperwork sent to the blood bank. There were no clinical manifestations noted on the paperwork, and no post-transfusion specimen was sent to the blood bank. What type of reaction most likely occurred?",
+    "options": [
+      "Cause not related to transfusion",
+      "Acute hemolytic reaction",
+      "Anaphylactic reaction",
+      "Volume overload"
+    ],
+    "answer": "A",
+    "explanation": "This example represents a situation where the pathologist was not provided with all information needed to interpret the reaction. There was no information on patient symptoms, the patient had received another unit of RBCs hours previously with no problems, and a postreaction specimen was not collected. Therefore, any serological abnormalities could not be identified. The U.S. Food and Drug Administration (FDA) recommends collecting a postmortem specimen if a reaction is called so that the investigation of transfusion reaction can be completed. In this case, the pathologist interpreted the reaction as not related to transfusion because no symptoms were documented."
+  },
+  {
+    "id": 1910,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "A male patient with cancer was admitted to the hospital with acute abdominal pain and a hemoglobin level of 6 g/dL. Small bowel resection was indicated, but the attending physician wanted to raise the patient’s hemoglobin level to 12 g/dL before surgery. How many units of RBCs would most likely be required to accomplish this?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "8"
+    ],
+    "answer": "C",
+    "explanation": "One unit of RBCs will raise the hemoglobin level by approximately 1.0 to 1.5 g/dL, and the hematocrit by 3% to 4%. Results vary, depending on the age of the blood and the patient’s blood volume and hydration status. Six units will raise the hemoglobin level to at least 12 g/dL."
+  },
+  {
+    "id": 1911,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "Which of the following is not a viable method for removing leukocytes from RBCs?",
+    "options": [
+      "Prestorage filtration",
+      "Bedside filtration",
+      "Poststorage filtration",
+      "Buffy coat removal"
+    ],
+    "answer": "D",
+    "explanation": "Removal of the buffy coat, which contains both platelets and white blood cells (WBCs), is not an approved method for leukocyte reduction of RBCs. The other methods can be employed to achieve a leukocyte reduction of less than 5 × 10⁶."
+  },
+  {
+    "id": 1912,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "Four units of packed RBCs were brought to the nurses’ station at 10:20 a.m. Two units were transfused immediately, and 1 unit was transfused at 10:40 a.m. The remaining unit was returned to the blood bank at 11:00 a.m. The units were not refrigerated after leaving the blood bank. What problem(s) is (are) present in this situation?",
+    "options": [
+      "The only problem is with the returned unit; the 30-minute limit has expired and the unit cannot be used",
+      "The unit should not have been transfused at 10:40 a.m. because the time limit had expired; this unit and the remaining unit should have been returned to the blood bank",
+      "The returned unit may be held for this patient for 48 hours but cannot be used for another patient",
+      "No problems; all actions were performed within the allowable time limits"
+    ],
+    "answer": "A",
+    "explanation": "There is a 30-minute time limit for a unit of RBCs that is not kept under proper storage conditions (1°C–6°C)."
+  },
+  {
+    "id": 1913,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "A unit of whole blood is collected at 10:00 a.m. and stored at 20°C to 24°C. What is the last hour at which platelet concentrates may be made from this unit?",
+    "options": [
+      "4:00 p.m.",
+      "6:00 p.m.",
+      "7:00 p.m.",
+      "8:00 p.m."
+    ],
+    "answer": "B",
+    "explanation": "Platelet preparation from whole blood must be done within 8 hours of collection."
+  },
+  {
+    "id": 1914,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "Which of the following is acceptable according to the AABB standards?",
+    "options": [
+      "Rejuvenated RBCs may be made within 3 days of outdate and transfused or frozen within 24 hours of rejuvenation",
+      "Frozen RBCs must be prepared within 30 minutes of collection and may be used within 10 years",
+      "Irradiated RBCs must be treated within 8 hours of collection and transfused within 6 hours",
+      "Leukocyte-reduced RBCs must be prepared within 6 hours of collection and transfused within 6 hours of preparation"
+    ],
+    "answer": "A",
+    "explanation": "Rejuvenated RBCs may be prepared within 3 days of the outdate of the unit and washed and transfused or frozen within 24 hours. A unit of RBCs may be frozen within 6 days of collection. An RBC unit can be irradiated any time prior to the expiration date; once irradiated, the unit must be transfused within 28 days of irradiation or the original outdate, whichever comes first. Leukocyte-reduced RBCs should be prepared within 6 hours of collection, but must be given within 24 hours, if prepared using an open system. Leukocyte-reduced RBCs prepared using a closed system may be kept until the original date of expiration."
+  },
+  {
+    "id": 1915,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "Which of the following is true regarding apheresis platelets?",
+    "options": [
+      "The minimum platelet count must be 3.0 × 10¹¹, pH must be 6.0 or greater",
+      "The minimum platelet count must be 3.0 × 10¹⁰, pH must be 6.2 or less",
+      "The minimum platelet count must be 3.0 × 10¹¹, pH must be 6.2 or greater",
+      "The minimum platelet count must be 5.5 × 10¹⁰, pH must be 6.0 or less"
+    ],
+    "answer": "C",
+    "explanation": "Single-donor platelets prepared by apheresis must contain a minimum of 3.0 × 10¹¹ platelets, and pH must be 6.2 or higher throughout the shelf life of the product."
+  },
+  {
+    "id": 1916,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What is the component of choice for a patient with chronic granulomatous disease (CGD)?",
+    "options": [
+      "Fresh frozen plasma (FFP)",
+      "Granulocytes",
+      "Cryoprecipitate",
+      "RBCs"
+    ],
+    "answer": "B",
+    "explanation": "Patients with CGD cannot fight bacterial infections because of dysfunctional phagocytic enzymes; granulocyte concentrates are the product of choice for these patients."
+  },
+  {
+    "id": 1917,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What method can be employed to detect bacteria in random donor platelets?",
+    "options": [
+      "pH",
+      "Glucose",
+      "Pan-genera detection (PGD) assay",
+      "Gram stain"
+    ],
+    "answer": "C",
+    "explanation": "The FDA has mandated that pH and glucose can no longer be used as a screening test for platelets. The Verax PGD assay has been FDA approved for both single-donor platelets and random-donor platelets for bacteria screening."
+  },
+  {
+    "id": 1918,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "All of the following statements regarding FFP are true, except:",
+    "options": [
+      "FFP must be prepared within 24 hours of collection",
+      "After thawing, FFP must be transfused within 24 hours",
+      "Storage temperature for FFP with a 1-year shelf life is –18°C or less",
+      "When thawed, FFP must be stored between 1°C to 6°C"
+    ],
+    "answer": "A",
+    "explanation": "FFP must be prepared within 8 hours after collection or according to FDA-cleared operator manual/inserts."
+  },
+  {
+    "id": 1919,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What may be done to RBCs before transfusion to a patient with cold agglutinin disease to reduce the possibility of a transfusion reaction?",
+    "options": [
+      "Irradiate to prevent graft-versus-host-disease (GVHD)",
+      "Wash with 0.9% saline",
+      "Warm to 37°C with a blood warmer",
+      "Transport so that temperature is maintained at 20°C to 24°C"
+    ],
+    "answer": "C",
+    "explanation": "A patient having cold agglutinins might have a reaction to a cold blood product. The product should be warmed to 37°C before transfusion."
+  },
+  {
+    "id": 1920,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "A unit of packed RBCs is split using the open system. One of the half units is used. What may be done with the second half unit?",
+    "options": [
+      "Must be issued within 24 hours",
+      "Must be issued within 48 hours",
+      "Must be irradiated",
+      "Must retain the original expiration date"
+    ],
+    "answer": "A",
+    "explanation": "The other half unit must be issued within 24 hours, if an open system is used to split the unit."
+  },
+  {
+    "id": 1921,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What should be done if a noticeable clot is found in an RBC unit?",
+    "options": [
+      "Issue the unit; the blood will be filtered",
+      "Issue the unit; note the presence of a clot on the release form",
+      "Filter the unit in the blood bank before issue",
+      "Do not issue the unit"
+    ],
+    "answer": "D",
+    "explanation": "A unit having a noticeable clot should not be issued for transfusion to a patient. The clot may be an indication of contamination or bacterial growth."
+  },
+  {
+    "id": 1922,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "Cryoprecipitate may be used to treat all of the following, except:",
+    "options": [
+      "von Willebrand disease",
+      "Hypofibrinogenemia",
+      "Idiopathic thrombocytopenic purpura (ITP)",
+      "Factor XIII deficiency"
+    ],
+    "answer": "C",
+    "explanation": "Cryoprecipitate may be used to treat von Willebrand disease, hypofibrinogenemia, and factor XIII deficiency, but is not indicated in ITP. IVIG is the product of choice for ITP."
+  },
+  {
+    "id": 1923,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "SITUATION: A transplant patient may receive only type A or AB platelets. Only type O apheresis platelets are available. What devices may be used to deplete the incompatible plasma and replace with sterile saline?",
+    "options": [
+      "Cytospin/irradiator",
+      "Water bath/centrifuge",
+      "Centrifuge/sterile connecting device",
+      "Cell washer/heat sealer"
+    ],
+    "answer": "C",
+    "explanation": "In the event of an ABO-mismatched stem cell transplant, special attention must be paid to the choice of transfused blood products. Type A or AB platelets may be given to a transplant in which the donor is type A and the recipient is type O; once the stem cells engraft, platelets/plasma must be compatible with type A cells. If only type O single-donor platelets are available, the product can be spun down using a centrifuge and plasma can be removed. Then, a sterile connecting device can be used to aseptically transfer sterile isotonic saline to the platelet product, replacing the incompatible plasma."
+  },
+  {
+    "id": 1924,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What component(s) is (are) indicated for patients who have anti-IgA antibodies?",
+    "options": [
+      "Whole blood",
+      "Packed RBCs",
+      "Washed or deglycerolized RBCs",
+      "Granulocytes"
+    ],
+    "answer": "C",
+    "explanation": "Patients with anti-IgA antibodies should not receive components containing plasma. Washed or deglycerolized RBCs can be issued."
+  },
+  {
+    "id": 1925,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What is the expiration date for pooled cryoprecipitate (pooled before freezing)?",
+    "options": [
+      "12 months from latest date of collection of product in pool",
+      "12 months from earliest date of collection of product in pool",
+      "4 hours",
+      "6 hours"
+    ],
+    "answer": "B",
+    "explanation": "Expiration of pooled cryoprecipitate must take into account that there may be units that makeup the pool with differing collection dates where the earliest date is used to determine the expiration date."
+  },
+  {
+    "id": 1926,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "All of the following are true regarding washed RBCs, except:",
+    "options": [
+      "RBCs are washed with 1 to 2 L of normal saline",
+      "Volume is 180 mL",
+      "Shelf life is extended",
+      "Leukocytes are removed"
+    ],
+    "answer": "C",
+    "explanation": "Washed RBCs renders the system “open” and shortens the expiration time to 24 hours."
+  },
+  {
+    "id": 1927,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What is a special condition for the storage of platelets?",
+    "options": [
+      "Room temperature, 20°C to 24°C",
+      "No other components may be stored with platelets",
+      "Platelets must be stored upright in separate containers",
+      "Platelets require constant agitation at 20°C to 24°C"
+    ],
+    "answer": "D",
+    "explanation": "Platelets require constant agitation and are stored at temperatures between 20°C and 24°C. Cold-stored platelets (single donor [apheresis] platelets stored at 1-6°C for up to 3 days) may be used for actively bleeding patients, but are not approved for treating thrombocytopenia."
+  },
+  {
+    "id": 1928,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "Transfusion of an irradiated product is indicated in all of the following conditions except:",
+    "options": [
+      "Exchange transfusion",
+      "Bone marrow transplantation",
+      "Severe combined immunodeficiency syndrome (SCIDS)",
+      "Warm autoimmune hemolytic anemia"
+    ],
+    "answer": "D",
+    "explanation": "WAIHA would not require irradiation unless the patient had an underlying immunosuppressive disorder."
+  },
+  {
+    "id": 1929,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What percentage of RBCs must be retained in leukocyte-reduced RBCs?",
+    "options": [
+      "75%",
+      "80%",
+      "85%",
+      "100%"
+    ],
+    "answer": "C",
+    "explanation": "An RBC unit that has been leukocyte reduced must retain 85% of original RBCs."
+  },
+  {
+    "id": 1930,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "Which of the following is true regarding granulocyte concentrates?",
+    "options": [
+      "The product must contain a maximum of 1.0 × 10¹⁰ granulocytes",
+      "pH must be 6.0",
+      "The product must be crossmatched",
+      "The product must be irradiated"
+    ],
+    "answer": "C",
+    "explanation": "Granulocyte concentrates contain a large amount of RBCs (greater than 2 mL) that must be crossmatched with the recipient’s serum."
+  },
+  {
+    "id": 1931,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What course of action should be taken if an MLS inadvertently irradiates a unit of RBCs twice?",
+    "options": [
+      "Issue the unit",
+      "Discard the unit",
+      "Change the expiration date; then issue the unit",
+      "Note on the irradiation sticker that the unit was irradiated twice, and then issue the unit"
+    ],
+    "answer": "B",
+    "explanation": "If an MLS mistakenly irradiates a unit of RBCs more than once, the unit must be discarded because of subsequent potassium accumulation. This does not apply to platelets."
+  },
+  {
+    "id": 1932,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What components(s) may be shipped together with FFP?",
+    "options": [
+      "Frozen RBCs and cryoprecipitate",
+      "Platelets",
+      "Packed RBCs and granulocytes",
+      "Double RBC units"
+    ],
+    "answer": "A",
+    "explanation": "FFP requires dry ice for shipment. Frozen RBCs and cryoprecipitate also require dry ice."
+  },
+  {
+    "id": 1933,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "A blood supplier ships 3 units of pooled cryoprecipitate. Each pool consists of 5 units of cryoprecipitate. If one unit is thawed at 5:00 p.m., when must it be dispensed from the blood bank?",
+    "options": [
+      "Before 9:00 p.m.",
+      "Before 11:00 p.m.",
+      "Before 12:00 a.m.",
+      "Before 5:00 p.m. the next day"
+    ],
+    "answer": "A",
+    "explanation": "A thawed unit of pooled cryoprecipitate must be dispensed within 4 hours unless a sterile connecting device was used, which would extend expiration to 6 hours."
+  },
+  {
+    "id": 1934,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "How does irradiation prevent transfusion-associated graft-versus-host disease (TA-GVHD)?",
+    "options": [
+      "Gamma rays and x-rays destroy the lymphocytes’ ability to divide",
+      "X-rays cause lysis of the lymphocytes",
+      "Gamma rays enhance lymphocyte reactivity",
+      "Ultraviolet radiation induces apoptosis of lymphocytes"
+    ],
+    "answer": "A",
+    "explanation": "Gamma rays or x-rays have the ability to prohibit a lymphocyte’s ability to divide, preventing TA-GVHD."
+  },
+  {
+    "id": 1935,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "Which component has the longest expiration date?",
+    "options": [
+      "Cryoprecipitate",
+      "FFP",
+      "Frozen RBCs",
+      "Platelet concentrates"
+    ],
+    "answer": "C",
+    "explanation": "Frozen RBCs may be kept for up to 10 years, or longer if the transfusion service or blood center has a policy for extension beyond 10 years. FFP and cryoprecipitate stored at –18°C or lower expire in 1 year. If FFP is kept at –65°C or lower, the expiration time is 7 years. Platelet concentrates expire from 24 hours to 5 days, depending on the collection system used."
+  },
+  {
+    "id": 1936,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "All of the following are advantages of using single-donor platelets as opposed to random donor platelets, except:",
+    "options": [
+      "Less preparation time",
+      "Less antigen exposure for patients",
+      "May be HLA matched",
+      "No pooling is required"
+    ],
+    "answer": "A",
+    "explanation": "Single-donor platelets require more preparation time compared with random-donor platelets because they are prepared by apheresis, which may require 1 to 3 hours, depending on the instrumentation used. Pooling random donor platelets in equivalent amounts may require only a few minutes."
+  },
+  {
+    "id": 1937,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What is the expiration of cryoprecipitate once pooled without the use of a sterile connecting device?",
+    "options": [
+      "4 hours",
+      "6 hours",
+      "8 hours",
+      "24 hours"
+    ],
+    "answer": "A",
+    "explanation": "When individual cryoprecipitate units are pooled in an open system, the expiration time is 4 hours; if cryoprecipitate is pooled using a sterile connecting device, the expiration time is 6 hours."
+  },
+  {
+    "id": 1938,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "What is the number of WBCs permitted in a unit of leukocyte-reduced RBCs?",
+    "options": [
+      "Less than 5 × 10¹⁰",
+      "Less than 5 × 10⁶",
+      "Less than 8.3 × 10⁵",
+      "Less than 8.3 × 10⁶"
+    ],
+    "answer": "B",
+    "explanation": "RBCs that have been leukocyte reduced must have fewer than 5 × 10⁶ WBCs per unit."
+  },
+  {
+    "id": 1939,
+    "section": "Components",
+    "chapter": "Blood Banking",
+    "question": "SITUATION: A patient with cancer recently developed a severe infection. The patient’s hemoglobin level is 8 g/dL as a result of chemotherapy with a drug known to cause bone marrow depression and immunodeficiency. Which blood products are indicated for this patient?",
+    "options": [
+      "Liquid plasma and cryoprecipitate",
+      "Crossmatched platelets and washed RBCs",
+      "Factor IX concentrates and FFP",
+      "Irradiated RBCs, platelets, and granulocytes"
+    ],
+    "answer": "D",
+    "explanation": "The patient with cancer may be immunocompromised because of the medication used but needs to receive RBCs for anemia; therefore, irradiated RBCs are indicated. Platelets may be needed to control bleeding, and granulocytes may be indicated for short-term control of severe infection."
+  },
+  {
+    "id": 1940,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which of the following individuals is acceptable as a blood donor?",
+    "options": [
+      "A 29-year-old man who received the hepatitis B vaccine last week",
+      "A 21-year-old woman who had her nose pierced last week",
+      "A 30-year-old man who lived in Zambia for 3 years and returned last month",
+      "A 54-year-old man who tested positive for hepatitis C last year but has no active symptoms of disease"
+    ],
+    "answer": "A",
+    "explanation": "If the donor is symptom free, there is no deferral period for the hepatitis B vaccine. Persons who have had body piercing are given a 12-month deferral. Persons who lived in an area endemic for malaria or who received antimalarial drugs are deferred for 3 years. A positive test for the hepatitis C virus (HCV) is cause for indefinite deferral."
+  },
+  {
+    "id": 1941,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "SITUATION: A 53-year-old woman donates blood at her place of employment. She weighs 150 lb and has a hemoglobin level of 13 g/dL. She is currently on warfarin and vitamin B₁₂. Is she an acceptable donor?",
+    "options": [
+      "Yes",
+      "No, she is on warfarin",
+      "Yes, for RBCs only",
+      "No, her hemoglobin is too low"
+    ],
+    "answer": "C",
+    "explanation": "Her age and hemoglobin meet donor criteria. However, because she is currently on warfarin, only RBCs can be prepared from her donation."
+  },
+  {
+    "id": 1942,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which immunization has the longest deferral period?",
+    "options": [
+      "Hepatitis B immune globulin (HBIG)",
+      "Rubella vaccine",
+      "Influenza vaccine",
+      "Yellow fever vaccine"
+    ],
+    "answer": "A",
+    "explanation": "Deferral for HBIG injection is 12 months. Deferral for rubella vaccine is 4 weeks. The deferral period for influenza and yellow fever vaccines is 2 weeks."
+  },
+  {
+    "id": 1943,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "The following whole blood donors regularly give blood. Which donor may donate on September 10?",
+    "options": [
+      "A 40-year-old woman who last donated on July 23",
+      "A 28-year-old man who had plateletpheresis on August 24",
+      "A 52-year-old man who made an autologous donation on September 9",
+      "A 23-year-old woman who donated blood for her aunt on August 14"
+    ],
+    "answer": "B",
+    "explanation": "A plateletpheresis donor must wait at least 48 hours between donations. The waiting period following an autologous donation is at least 3 days. An 8-week interval must pass between all other types of donations."
+  },
+  {
+    "id": 1944,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which of the following precludes acceptance of a plateletpheresis donor?",
+    "options": [
+      "Platelet count of 75 × 10⁹/L in a donor who is a frequent platelet donor",
+      "Plasma loss of 800 mL from plasmapheresis 1 week ago",
+      "Plateletpheresis performed 4 days ago",
+      "Aspirin ingested 7 days ago"
+    ],
+    "answer": "A",
+    "explanation": "To be eligible for plateletpheresis, the platelet count should be greater than 150 × 10⁹/L for a frequent platelet donor. Plasma loss exceeding 1,000 mL would be cause for rejection, but not 800 mL. A donor may donate 24 times a year, but not as frequent as once every 2 days in a 7-day period. A donor cannot ingest aspirin within 36 hours of platelet donation."
+  },
+  {
+    "id": 1945,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which of the following donors could be accepted for whole blood donation?",
+    "options": [
+      "A construction worker who was incarcerated for opiate abuse",
+      "A triathlete with a pulse of 45",
+      "A man who is currently taking finasteride (Propecia)",
+      "A woman in her 14th week of pregnancy"
+    ],
+    "answer": "B",
+    "explanation": "Athletes may have a pulse below 50 and may still be acceptable as blood donors. Drug addiction is cause for permanent deferral, as is a major illness. The deferral period after treatment for syphilis or gonorrhea is 12 months."
+  },
+  {
+    "id": 1946,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which physical examination result is cause for rejecting a whole blood donor?",
+    "options": [
+      "Weight of 105 lb",
+      "Pulse of 75",
+      "Temperature of 37.4°C (99.3°F)",
+      "Diastolic pressure of 110 mm Hg"
+    ],
+    "answer": "D",
+    "explanation": "Diastolic pressure must not be higher than 100 mm Hg. Donors weighing less than 110 lb may donate up to 12% of their blood volume (volume = weight in kg/50 × 450 mL). Oral temperature must not be greater than 37.4°C (99.5°F). BP limits for donation are 180 mm Hg for systolic and 100 mm Hg for diastolic pressure. The limit for hemoglobin is 12.5 g/dL and for hematocrit 38%."
+  },
+  {
+    "id": 1947,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which situation is not a cause for indefinite deferral of a donor?",
+    "options": [
+      "Male donor whose father has been diagnosed with Creutzfeldt-Jakob disease (CJD)",
+      "Donation of a unit of blood that transmitted hepatitis B virus (HBV) to a recipient",
+      "Donor tested reactive for HBV by nucleic acid testing (NAT)",
+      "Accidental needlestick 1 year ago; negative for infectious disease"
+    ],
+    "answer": "D",
+    "explanation": "An accidental needlestick would not be a cause for indefinite deferral of a donor. The deferral period is 1 year."
+  },
+  {
+    "id": 1948,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "A whole blood donor currently on clopidogrel (Plavix) is precluded from donating which product?",
+    "options": [
+      "Platelets",
+      "RBCs",
+      "FFP",
+      "Cryoprecipitate"
+    ],
+    "answer": "A",
+    "explanation": "Clopidogrel (Plavix) renders platelets nonfunctional, and therefore potential donors on this medication cannot donate platelets."
+  },
+  {
+    "id": 1949,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "How much anticoagulant would have to be removed from the collection bag given a donor who weighs 90 lb?",
+    "options": [
+      "12 mL",
+      "15 mL",
+      "20 mL",
+      "23 mL"
+    ],
+    "answer": "A",
+    "explanation": "To determine the amount of anticoagulant to remove when the donor is less than 110 lb, divide weight by 110 lb, and multiply by 450 mL; divide that number by 100, and multiply by 14 (this gives the anticoagulant volume needed); then subtract this from 63 mL, which is the standard volume of anticoagulant in a 450 mL bag. The result is the amount of anticoagulant to remove."
+  },
+  {
+    "id": 1950,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "A woman begins to breathe rapidly while donating blood. Choose the correct course of action.",
+    "options": [
+      "Continue the donation; rapid breathing is not a reason to discontinue a donation",
+      "Withdraw the needle, raise her feet, and administer ammonia",
+      "Discontinue the donation, and provide a paper bag for donor to breathe slowly into",
+      "Tell her to sit upright, and apply a cold compress to her forehead"
+    ],
+    "answer": "C",
+    "explanation": "This woman is hyperventilating; therefore, the donation should be discontinued. A paper bag should be provided to the donor to breathe into to increase the carbon dioxide in the donor’s air."
+  },
+  {
+    "id": 1951,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "A donor bag is half filled during donation when the blood flow stops. Select the correct course of action.",
+    "options": [
+      "Closely observe the bag for at least 3 minutes; if blood flow does not resume, withdraw the needle",
+      "Remove the needle immediately, and discontinue the donation",
+      "Check and reposition the needle, if necessary; if blood flow does not resume, withdraw the needle",
+      "Withdraw the needle, and perform a second venipuncture in the other arm"
+    ],
+    "answer": "C",
+    "explanation": "If blood flow has stopped, check the needle first. If blood flow does not resume after repositioning, then withdraw the needle and discontinue the donation. Do not perform a second venipuncture on the donor."
+  },
+  {
+    "id": 1952,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Who is the best candidate for a predeposit autologous donation?",
+    "options": [
+      "A 45-year-old man who is having elective surgery in 2 weeks; he has alloanti-k",
+      "A 23-year-old female patient with leukemia and a hemoglobin level of 10 g/dL",
+      "A 12-year-old boy who has hemophilia",
+      "A 53-year-old woman who has septicemia"
+    ],
+    "answer": "A",
+    "explanation": "The 45-year-old man with alloanti-k is the best candidate for predeposit autologous donation because compatible blood will be hard to find if he needs blood after surgery. The other candidates may not be good choices for donation because the process may prove harmful to them."
+  },
+  {
+    "id": 1953,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Can an autologous donor donate blood on Monday if he or she is having surgery on Friday?",
+    "options": [
+      "Yes, he or she can donate up to 72 hours before surgery",
+      "No, he or she cannot donate within 7 days of surgery",
+      "Yes, he or she can donate, but only a half a unit",
+      "No, he or she cannot donate within 5 days of surgery"
+    ],
+    "answer": "A",
+    "explanation": "An autologous donor can donate up to 72 hours before expected surgery."
+  },
+  {
+    "id": 1954,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which of the following is an acceptable time in which a unit of whole blood is collected?",
+    "options": [
+      "33 minutes",
+      "25 minutes",
+      "20 minutes",
+      "13 minutes"
+    ],
+    "answer": "D",
+    "explanation": "A unit of whole blood should be collected within 15 minutes."
+  },
+  {
+    "id": 1955,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which of the following is true regarding acute normovolemic hemodilution?",
+    "options": [
+      "One or more units of blood are withdrawn from the patient and replaced with FFP",
+      "Units removed may be stored in the operating room at room temperature for 8 hours",
+      "Units removed may be stored in the operating room at room temperature for 24 hours",
+      "Unused units can be added to the general donor blood inventory"
+    ],
+    "answer": "B",
+    "explanation": "In acute normovolemic hemodilution, one or more units of blood are removed from the donor and replaced with crystalloid or colloid. Blood may be stored at room temperature for up to 8 hours or at 1°C to 6°C for up to 24 hours. Bleeding during surgery results in less RBC loss after hemodilution, and the autologous RBCs are infused after bleeding stops. Such units are for autologous transfusion only."
+  },
+  {
+    "id": 1956,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "All of the following apply to a double RBC unit apheresis collection except:",
+    "options": [
+      "The hematocrit must be at least 38%",
+      "The weight for a female is at least 150 lb",
+      "The height for a male is at least 5 ft 1 in",
+      "The deferral period following collection is 16 weeks"
+    ],
+    "answer": "A",
+    "explanation": "The minimum hematocrit for a double RBC donation is 40%."
+  },
+  {
+    "id": 1957,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "An autologous unit of whole blood was collected on a 33-year-old woman in preparation for a knee replacement procedure in 3 weeks. The whole blood unit had her hyphenated last name, first name, and last four digits of her social security number for identification. The laboratory computer system, however, only had her married name and first name, medical record number, and social security number. What should be done with this blood product?",
+    "options": [
+      "Discard the unit",
+      "Make the unit available for transfusion",
+      "Confirm the name with the donor, have admissions make the correction in the computer system, and then make the unit available for transfusion",
+      "Ensure that social security numbers match, confirm the name with the donor and have admissions make the correction in the computer system with the medical director’s approval, and then make the unit available for transfusion"
+    ],
+    "answer": "D",
+    "explanation": "This is a common scenario with women who have recently married, and have not changed their license or other form of identification given to the collection facility. Checking that other demographic information matches is sufficient, if approved by the medical director, because an autologous unit is very difficult to replace in time for surgery."
+  },
+  {
+    "id": 1958,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "What is the youngest age a person can make allogeneic whole blood donation?",
+    "options": [
+      "14 years",
+      "15 years",
+      "16 years",
+      "17 years"
+    ],
+    "answer": "C",
+    "explanation": "In most states, the youngest age a person can donate is 16 years with parental permission."
+  },
+  {
+    "id": 1959,
+    "section": "Donors",
+    "chapter": "Blood Banking",
+    "question": "Which of the following donors are acceptable for whole blood donation?",
+    "options": [
+      "A man who had sex with another man 2 weeks ago",
+      "A male construction worker who tested positive for hepatitis B surface antigen (HBsAg)",
+      "A man who had sex with another man 2 years ago",
+      "A female who had sex with a male who had sex with another male (MSM) 1 month ago"
+    ],
+    "answer": "C",
+    "explanation": "Men who have sex with men can donate blood if they have not had sex with another man in the past year."
+  },
+  {
+    "id": 1960,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "All of the following are reasons for a positive DAT on cord blood cells of a newborn except:",
+    "options": [
+      "High concentrations of Wharton jelly on cord blood cells",
+      "Immune anti-A from an O mother on the cells of an A baby",
+      "Immune anti-D from an Rh negative mother on the cells of an Rh-positive baby",
+      "Immune anti-K from a K-negative mother on the cells of a K-negative baby"
+    ],
+    "answer": "D",
+    "explanation": "Immune anti-K from the mother would not coat the baby’s RBCs if they did not contain the K antigen; therefore, the DAT result would be negative."
+  },
+  {
+    "id": 1961,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "A fetal screen yielded negative results on a mother who is O negative and infant who is O positive. What course of action should be taken?",
+    "options": [
+      "Perform a Kleihauer-Betke test",
+      "Issue one full dose of RhIg",
+      "Perform a DAT on the infant",
+      "Perform an antibody screen on the mother"
+    ],
+    "answer": "B",
+    "explanation": "If the fetal screen or rosette test has a negative result, indicating the fetal maternal blood is negligible in a possible RhIg candidate, standard practice is to issue one dose of RhIg."
+  },
+  {
+    "id": 1962,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "What should be done when a woman who is 24 weeks pregnant has a positive antibody screen?",
+    "options": [
+      "Perform an antibody identification panel; titer, if necessary",
+      "No need to do anything until 30 weeks’ gestation",
+      "Administer RhIg",
+      "Adsorb the antibody onto antigen-positive cells"
+    ],
+    "answer": "A",
+    "explanation": "The identification of the antibody is very important at this stage of the pregnancy. If the antibody is determined to be clinically significant, then a titer may determine the strength of the antibody and the need for clinical intervention."
+  },
+  {
+    "id": 1963,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "All of the following are interventions for fetal distress caused by maternal antibodies attacking fetal cells except:",
+    "options": [
+      "Intrauterine transfusion",
+      "Plasmapheresis on the mother",
+      "Transfusion of antigen-positive cells to the mother",
+      "Middle cerebral artery peak systolic velocity (MCA-PSV)"
+    ],
+    "answer": "C",
+    "explanation": "Transfusion of antigen-positive cells to the mother who already has an antibody might cause a transfusion reaction and/or evoke an even stronger antibody response, possibly causing more harm to the fetus."
+  },
+  {
+    "id": 1964,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "Cord blood cells are washed six times with saline, and the DAT result and negative control are still positive. What should be done next?",
+    "options": [
+      "Obtain a heelstick sample",
+      "Record the DAT result as positive",
+      "Obtain another cord blood sample",
+      "Perform elution on the cord blood cells"
+    ],
+    "answer": "A",
+    "explanation": "If the cord blood cells contain excessive Wharton jelly, then further washing or obtaining another cord blood sample will not solve the problem. A heelstick sample will not contain Wharton jelly and should give a valid DAT result."
+  },
+  {
+    "id": 1965,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "What can be done if HDFN is caused by maternal anti-K?",
+    "options": [
+      "Give Kell immune globulin",
+      "Monitor the mother’s antibody level",
+      "Prevent formation of K-positive cells in the fetus",
+      "Not a problem; anti-K is not known to cause HDFN"
+    ],
+    "answer": "B",
+    "explanation": "Anti-D is the only antibody for which prevention of HDFN is possible. If a pregnant woman develops anti-K, she will be monitored to determine if the antibody level and signs of fetal distress necessitate clinical intervention."
+  },
+  {
+    "id": 1966,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "Should an O-negative mother receive RhIg if a positive DAT on the newborn is caused by immune anti-A?",
+    "options": [
+      "No, the mother is not a candidate for RhIg because of the positive DAT result",
+      "Yes, if the baby’s type is Rh negative",
+      "Yes, if the baby’s type is Rh positive",
+      "No, the baby’s problem is unrelated to Rh blood group antibodies"
+    ],
+    "answer": "C",
+    "explanation": "RhIg is immune anti-D and is given to Rh-negative mothers who give birth to Rh- positive babies and who do not have anti-D already formed from previous pregnancies or transfusion."
+  },
+  {
+    "id": 1967,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "Should an A-negative woman who has just had a miscarriage receive RhIg?",
+    "options": [
+      "Yes, but only if she does not have evidence of active anti-D",
+      "No, the type of the baby is unknown",
+      "Yes, but only a minidose regardless of trimester",
+      "No, RhIg is given to women at full-term pregnancies only"
+    ],
+    "answer": "A",
+    "explanation": "When the fetus is Rh positive or the Rh status of the fetus is unknown, termination of a pregnancy from any cause presents a situation in which an Rh-negative patient should receive RhIg. A minidose is used if the pregnancy is terminated in the first trimester."
+  },
+  {
+    "id": 1968,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "SITUATION: The automated blood bank analyzer reports a type of O negative on a woman who is 6 weeks pregnant with vaginal bleeding. The woman tells the emergency department physician she is O positive and presents a blood donor card. The MLS performs a test for weak D and observes a 1+ reaction in the AHG phase. The Kleihauer-Betke test result is negative. Is this woman a candidate for RhIg?",
+    "options": [
+      "Molecular testing is indicated to ascertain the type of weak D",
+      "Yes, she is Rh positive",
+      "No, there is no evidence of a fetal bleed",
+      "Yes, based on the automated typing results"
+    ],
+    "answer": "A",
+    "explanation": "The negative Kleihauer-Betke test result confirms that the positive reaction of the woman’s RBCs with anti-D at the IAT phase is not the result of fetal–maternal bleeding. The woman is weak D positive and, therefore, requires molecular testing to discern if she is a candidate for RhIg. Weak D types 1, 2, 3, and 4 do not make anti-D and do not require RhIg prophylaxis."
+  },
+  {
+    "id": 1969,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "Which of the following patients would be a candidate for RhIg?",
+    "options": [
+      "B-positive mother; B-negative baby; first pregnancy; no anti-D in mother",
+      "O-negative mother; A-positive baby; second pregnancy; no anti-D in mother",
+      "A-negative mother; O-negative baby; fourth pregnancy; anti-D in mother",
+      "AB-negative mother; B-positive baby; second pregnancy; anti-D in mother"
+    ],
+    "answer": "B",
+    "explanation": "An O-negative mother who gives birth to an A-positive baby and has no anti-D formed from a previous pregnancy would be a candidate for RhIg. A mother who already has active anti-D or a mother who gives birth to an Rh-negative baby is not a candidate for RhIg. Anti-D formation via active immunization typically has a titer greater than 4, compared with passive administration of anti-D, which has a titer less than 4."
+  },
+  {
+    "id": 1970,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "The Kleihauer-Betke acid elution test identifies 40 fetal cells in 2,000 maternal RBCs. How many full doses of RhIg are indicated?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "D",
+    "explanation": "To calculate the number of vials of RhIg to infuse, divide 40 by 2,000, and multiply by 5,000. This gives the estimated total blood volume of the mother in milliliters. Divide this number by 30 to obtain the number of doses. When the number to the right of the decimal point is less than 5, round down, and add one dose of RhIg. Conversely, when the number to the right of the decimal point is 5 or greater, round up, and add one dose of RhIg. In this example, the number of doses is 3.3. Rounding down and adding one vial gives an answer of four vials."
+  },
+  {
+    "id": 1971,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "Kernicterus is caused by the effects of:",
+    "options": [
+      "Anemia",
+      "Unconjugated bilirubin",
+      "Antibody specificity",
+      "Antibody titer"
+    ],
+    "answer": "B",
+    "explanation": "Kernicterus occurs because of high levels of unconjugated bilirubin. High levels of this pigment cross into the central nervous system, causing brain damage to the infant."
+  },
+  {
+    "id": 1972,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "Anti-E is detected in the serum of a woman in the first trimester of pregnancy. The first titer for anti-E is 32. Two weeks later, the antibody titer is 64 and then 128 after another 2 weeks. Clinically, there are beginning signs of fetal distress. What may be done?",
+    "options": [
+      "Induce labor for early delivery",
+      "Perform plasmapheresis to remove anti-E from the mother",
+      "Administer RhIg to the mother",
+      "Perform an intrauterine transfusion using E-negative cells"
+    ],
+    "answer": "B",
+    "explanation": "Plasmapheresis removes excess anti-E from the mother and provides a temporary solution to the problem until the fetus is mature enough to be delivered. The procedure may need to be performed several times, depending on how quickly and how high the levels of anti-E rise. Administration of RhIg would not contribute to solving this problem caused by anti-E. Intrauterine transfusion would not be performed before week 20 and would be considered only if there is evidence of severe hemolytic disease."
+  },
+  {
+    "id": 1973,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "What testing is done for exchange transfusion when the mother’s serum contains an alloantibody?",
+    "options": [
+      "Crossmatching and antibody screen",
+      "ABO, Rh, antibody screen, and crossmatching",
+      "ABO, Rh, antibody screen",
+      "ABO and Rh only"
+    ],
+    "answer": "B",
+    "explanation": "ABO (forward) and Rh are required. An antibody screen using either the neonatal serum or maternal serum is required. Crossmatching is necessary as long as maternal antibody persists in the infant’s blood."
+  },
+  {
+    "id": 1974,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "Which blood type may be transfused to an AB-positive baby who has HDFN caused by anti-D?",
+    "options": [
+      "AB negative, CMV negative, Hgb S negative; irradiated or O negative, CMV negative, Hgb S negative",
+      "AB positive, CMV negative; irradiated or O positive, CMV negative",
+      "AB negative only",
+      "O negative only"
+    ],
+    "answer": "A",
+    "explanation": "Either AB-negative or O-negative RBCs may be given to an AB-positive baby because both types are ABO compatible and lack the D antigen."
+  },
+  {
+    "id": 1975,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "All of the following are routinely performed on a cord blood sample except:",
+    "options": [
+      "Forward ABO typing",
+      "Antibody screen",
+      "Rh typing",
+      "DAT"
+    ],
+    "answer": "B",
+    "explanation": "An antibody screen is not performed routinely on a cord blood sample because a baby does not make antibodies until about 6 months of age. Any antibodies detected in a cord blood sample come from the mother."
+  },
+  {
+    "id": 1976,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "Why do Rh-negative women tend to have a positive antibody screen compared with Rh-positive women of childbearing age?",
+    "options": [
+      "They have formed active anti-D",
+      "They have received RhIg",
+      "They have formed anti-K",
+      "They have a higher rate of transfusion"
+    ],
+    "answer": "B",
+    "explanation": "The most common reason an Rh-negative woman has a positive antibody screen is because of previously receiving RhIg or passive anti-D."
+  },
+  {
+    "id": 1977,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "SITUATION: An O-negative mother gave birth to a B-positive infant. The mother had no history of antibodies or transfusion. This was her first child. The baby was mildly jaundiced, and the DAT result was weakly positive with polyspecific antisera. What could have caused the positive DAT result?",
+    "options": [
+      "Anti-D from the mother coating the infant RBCs",
+      "An alloantibody, such as anti-K, coating the infant RBCs",
+      "Maternal anti-B coating the infant RBCs",
+      "Maternal anti-A, B coating the infant RBCs"
+    ],
+    "answer": "D",
+    "explanation": "Anti-A,B is an IgG antibody and can cross the placenta and attach to infant cells. It is known as a single entity as opposed to separate antibodies. Anti-D would not be the cause because this is the first pregnancy. Anti-K is not the cause because there is no history of alloantibodies or past transfusions."
+  },
+  {
+    "id": 1978,
+    "section": "Hemolytic Disease of the Fetus and Newborn",
+    "chapter": "Blood Banking",
+    "question": "SITUATION: RhIg is requested on a 28-year-old woman with suspected abortion. When the nurse arrives in the blood bank to pick up the RhIg, she asks the MLS if it is a minidose. The MLS replies that it is a full dose, not a minidose. The nurse then requests to take 50 μg from the 300 μg syringe to satisfy the physician’s orders. What course of action should the MLS take?",
+    "options": [
+      "Let the nurse take the syringe of RhIg, so that she may withdraw 50 μg",
+      "Call a supervisor or pathologist",
+      "Instruct the nurse that the blood bank does not stock minidoses of RhIg and manipulating the full dose will compromise the purity of the product",
+      "Instruct the nurse that the blood bank does not stock minidoses of RhIg, and relay this information to the patient’s physician"
+    ],
+    "answer": "D",
+    "explanation": "Blood banks operate by strict standard operating procedures. These include decisions about which products are supplied from the blood bank. Although B may also be a solution, D is the best answer because the patient’s physician can communicate with the pathologist once he or she receives this information from the nurse."
+  },
+  {
+    "id": 1979,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "What protocol is followed when screening whole blood donors for HIV-1 RNA?",
+    "options": [
+      "Pools of 10 are tested; if the pool is nonreactive, donors are accepted",
+      "Pools of 20 are tested; if the pool is reactive, samples are tested individually",
+      "Pools of up to 16 donors are tested; if pool is reactive, individual samples are screened",
+      "All donors are screened individually; if samples are reactive, blood is discarded"
+    ],
+    "answer": "C",
+    "explanation": "Pools of up to 16 donors are tested by nucleic acid amplification technology. If the pool is reactive, samples from each individual donor are tested. Pooled donors may also be screened for Zika virus using nucleic acid amplification."
+  },
+  {
+    "id": 1980,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "Currently, nucleic acid testing (NAT) testing is performed to detect which viruses?",
+    "options": [
+      "HIV and Human T-cell lymphotropic virus (HTLV-1)",
+      "HTLV I/II",
+      "HIV, HCV, HBV, Zika, and West Nile virus (WNV)",
+      "HIV, HBV, and WNV"
+    ],
+    "answer": "C",
+    "explanation": "According to the AABB standards, NAT testing is required for viruses HIV-1, HCV, HBV, Zika, and WNV."
+  },
+  {
+    "id": 1981,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "John comes in to donate a unit of whole blood at the collection center of the community blood supplier. The enzyme immunoassay assay (EIA) screen for anti-HIV-1,2 is nonreactive; however, the NAT HIV is reactive. After 8 weeks John is tested again and found to be NAT nonreactive and EIA anti-HIV-1,2 nonreactive:",
+    "options": [
+      "This renders him eligible for donation",
+      "Donation is deferred for 6 months",
+      "Status is dependent on further confirmatory testing",
+      "Donation is deferred for 12 months"
+    ],
+    "answer": "A",
+    "explanation": "According to the FDA guidelines, donors who retest as NAT HIV nonreactive and negative for anti-HIV-1,2 are eligible to donate in their re-entry program."
+  },
+  {
+    "id": 1982,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "What marker is the first to appear in HBV infection?",
+    "options": [
+      "Hepatitis B core antibody (anti-HBc) IgM",
+      "HbsAg",
+      "Hepatitis B surface antibody (anti-HBs)",
+      "Anti-HBc IgG"
+    ],
+    "answer": "B",
+    "explanation": "The first viral marker of hepatitis B to appear in the serum once exposed is the HBSAg, which appears in as few as 5 days (5–28 days) after exposure."
+  },
+  {
+    "id": 1983,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "What marker indicates immunity to hepatitis B infection?",
+    "options": [
+      "Anti-HBc IgM",
+      "HBsAg",
+      "Anti-HBs",
+      "Anti-HBc IgG"
+    ],
+    "answer": "C",
+    "explanation": "Anti-HBs is indicative of immunity or vaccination to hepatitis B. Anti-HBc IgM occurs in the early stage of infection; anti-HBc IgG follows and may persist for years following infection. HBsAg is a marker of HBV infection, not immunity."
+  },
+  {
+    "id": 1984,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "A patient with multiple myeloma is placed on daratumumab (Darzalex). What tests are affected by this drug, and what are typical recommendations for transfusion?",
+    "options": [
+      "Antibody screen/least incompatible RBCs",
+      "ABO/washed RBCs",
+      "Rh/leukocyte-poor RBCs",
+      "All of the above"
+    ],
+    "answer": "A",
+    "explanation": "Daratumumab (Darzalex) is a monoclonal antibody directed against CD38, which shows enhanced expression on multiple myeloma tumor cells. Because CD38 is also expressed on RBCs, all screening cells will be positive. The serological workup appears as a warm autoantibody that cannot be resolved with adsorptions and often necessitates the transfusion of least incompatible RBCs."
+  },
+  {
+    "id": 1985,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "A unit tests positive for syphilis with use of the rapid plasma reagin (RPR) test. The Treponema pallidum particle agglutination (TP-PA) test on the same unit is negative. What is the disposition of the unit?",
+    "options": [
+      "The unit may be used to prepare components",
+      "The donor must be contacted and questioned further; if the RPR test result is most likely a false positive, then the unit may be used",
+      "The unit must be discarded",
+      "Cellular components may be prepared but must be irradiated before issue"
+    ],
+    "answer": "A",
+    "explanation": "This is a case of a false-positive screening test result (RPR). The confirmatory test for treponemal antibodies was negative. The donor unit is acceptable and may be used to prepare blood components."
+  },
+  {
+    "id": 1986,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "SITUATION: John Smith donated a unit of whole blood in May. RBCs made from whole blood were transfused to a recipient at a community hospital in June, with no apparent complications. The blood supplier notified the medical director of the hospital that the donor had reported engaging in high-risk behavior with another male in April, although viral tests remain negative and the donor is healthy. What course of action should be taken?",
+    "options": [
+      "No action should be taken",
+      "The recipient’s physician should be notified",
+      "The recipient’s physician and the recipient should be notified",
+      "The recipient should be notified"
+    ],
+    "answer": "B",
+    "explanation": "The recipient’s physician should be notified by the medical director to ascertain the current health status of the recipient, if known, and determine what treatment, if any, the recipient should receive."
+  },
+  {
+    "id": 1987,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "All of the following are required tests on donor blood, except:",
+    "options": [
+      "HBsAg",
+      "Anti-CMV",
+      "HIV-1",
+      "Anti-HTLV I/II"
+    ],
+    "answer": "B",
+    "explanation": "Testing of donor blood for antibodies to CMV is not required. However, testing may be done on units intended for transfusion to low-birth-weight infants born to seronegative mothers or units used for intrauterine transfusion; units intended for immunocompromised patients who are seronegative; prospective transplant recipients who are seronegative; or transplant recipients who have received a seronegative organ. Leukocyte-reduced RBCs carry a reduced risk of transmitting CMV and are recommended for such patients when CMV testing has not been performed on donor units. The prevalence of anti-CMV in the population ranges from 40% to 90%."
+  },
+  {
+    "id": 1988,
+    "section": "Serological Testing of Blood Products",
+    "chapter": "Blood Banking",
+    "question": "Which of the following bands would constitute a positive Western Blot result for HIV?",
+    "options": [
+      "p24, gp41, p17",
+      "p55, gp120, p51",
+      "gp160, p31, p56",
+      "p24, p30, p55"
+    ],
+    "answer": "A",
+    "explanation": "According to current FDA and CDC criteria, a sample is defined as anti-HIV positive if at least two of the following bands are present on Western blot: p24, gp41, and/or GP120/160."
+  },
+  {
+    "id": 1989,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "Is there a discrepancy between the following blood typing and secretor study results? {{table}} Secretor results: Anti-A + saliva + A₁ cells = 0; Anti-B + saliva + B cells = 4+; Anti-H + saliva + O cells = 0.",
+    "options": [
+      "No problem, the sample is from a group A secretor",
+      "Blood types as A and saliva types as B",
+      "Blood types as A, but the secretor study is inconclusive",
+      "No problem, the sample is from a group A nonsecretor"
+    ],
+    "answer": "A",
+    "explanation": "The blood typing result demonstrates A antigen on the RBCs and anti-B in serum. The secretor result reveals A antigen in the saliva. A antigen neutralized anti-A, preventing agglutination when A₁ cells were added. Each blood type (except a Bombay phenotype) contains some H antigen; therefore, H antigen in saliva would be bound by anti-H reagent. No agglutination would occur when O cells are added.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Blood typing",
+          "4+",
+          "0",
+          "0",
+          "4+"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 1990,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "What is the best course of action given the following test result? (Assume the patient has not been transfused recently.) {{table}}",
+    "options": [
+      "Nothing, typing is normal",
+      "Type patient cells with anti-A₁ lectin and type serum with A₂ cells",
+      "Retype patient cells; type with anti-H and anti-A,B; use screen cells or A₂ cells on patient serum; run patient autocontrol",
+      "Wash patient cells four times with saline; then repeat the forward type"
+    ],
+    "answer": "C",
+    "explanation": "The mixed-field reaction with anti-A suggests a subgroup of A, most likely A₃. The reverse grouping shows weak agglutination with A₁ cells, indicating anti-A₁. A positive reaction with anti-A,B would help to differentiate an A subgroup from group O. If A₂ cells are not agglutinated by patient serum, the result would indicate the presence of anti-A₁. If the patient’s serum agglutinates A₂ cells, then an alloantibody or autoantibody should be considered.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Result",
+          "Mixed field",
+          "0",
+          "1+",
+          "4+"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 1991,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "The following results were obtained on a 41-year-old female: {{table}} Due to the discrepant reverse grouping, a panel was performed on patient serum revealing the presence of anti-M. How can the reverse grouping be resolved?",
+    "options": [
+      "Repeat the reverse grouping with a 10-minute incubation at room temperature",
+      "Repeat the reverse grouping using A₁ cells that are negative for M antigen",
+      "Repeat the reverse grouping using A₁ cells that are positive for M antigen",
+      "No further work is necessary"
+    ],
+    "answer": "B",
+    "explanation": "The scenario showed an antibody in the patient serum directed toward M antigen, and the M antigen happened to be on the A₁ cells in reverse grouping. To solve this problem, find A₁ cells negative for M antigen or enzyme treat the A₁ cells to resolve the ABO discrepancy.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "A₁ cells",
+          "B cells",
+          "O cells"
+        ],
+        [
+          "Result",
+          "4+",
+          "0",
+          "3+",
+          "4+",
+          "3+"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 1992,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "A 59-year-old male came to the emergency department of a community hospital complaining of dizziness and fatigue. History included no transfusions and a positive rheumatoid factor 1 year ago. His complete blood count (CBC) confirmed anemia. A sample was sent to the blood bank for typing and crossmatching. Upon receipt of the sample in the blood bank, the MLS noticed the ethylenediaminetetraacetic acid (EDTA) sample appeared very viscous. Fearing that the sample would clog the automated instrument, testing was performed by using the tube method. The initial results, and the results after the patient’s RBCs were washed eight times with saline and testing was repeated, are shown below: {{table}} The antibody screen was negative at the IS, 37°C, and AHG phases; the check cells were positive. Crossmatch testing using two O-positive donor units revealed 1+ at IS, and negative results at the 37°C and AHG phases. The check cells were positive. In light of the crossmatching results, what is the next course of action?",
+    "options": [
+      "Use other donor cells for crossmatching",
+      "Perform a saline replacement for crossmatching",
+      "Run the crossmatching test using the Gel system",
+      "Result the crossmatch as incompatible"
+    ],
+    "answer": "B",
+    "explanation": "The history of the patient correlates with abnormal plasma proteins causing a positive result with the Rh control. Perform a saline replacement technique to rectify the incompatible crossmatches at IS.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "Anti-D",
+          "Rh Control",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Initial results",
+          "0",
+          "0",
+          "4+",
+          "2+",
+          "4+",
+          "4+"
+        ],
+        [
+          "After 8 saline washes",
+          "0",
+          "0",
+          "4+",
+          "0",
+          "4+",
+          "4+"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 1993,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "The following results were obtained on a 51-year-old male with hepatitis C: {{table}} What should be done next?",
+    "options": [
+      "Retype the patient’s sample to confirm group AB positive",
+      "Repeat the Rh typing",
+      "Run a saline control in forward grouping",
+      "Report the patient as group AB, Rh positive"
+    ],
+    "answer": "C",
+    "explanation": "In the case of an AB-positive person, a saline control must be run in forward grouping to obtain a negative reaction; this will ensure agglutination is specific in the other reactions.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "Anti-D",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Result",
+          "4+",
+          "4+",
+          "3+",
+          "0",
+          "0"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 1994,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "An Rh phenotyping shows the following results: {{table}} What is the most likely Rh genotype?",
+    "options": [
+      "R¹r’",
+      "R⁰r",
+      "R¹R¹",
+      "R¹r"
+    ],
+    "answer": "C",
+    "explanation": "The most likely genotype is R¹R¹.The possibilities are DCe/DCe or DCe/dCe, which translates to R¹R¹ or R¹h’. The former is more common.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-D",
+          "Anti-C",
+          "Anti-E",
+          "Anti-c",
+          "Anti-e"
+        ],
+        [
+          "Result",
+          "4+",
+          "2+",
+          "0",
+          "0",
+          "3+"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 1995,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "An obstetric patient, 34 weeks pregnant, shows a positive antibody screen at the indirect antiglobulin phase of testing in screening cells I and II; screening cell III was negative. She is group B, Rh negative. This is her first pregnancy. She has no prior history of transfusion. What is the most likely explanation for the positive antibody screen?",
+    "options": [
+      "She has developed an antibody to fetal RBCs",
+      "She probably does not have antibodies because this is her first pregnancy, and she has not been transfused; check for technical error",
+      "She received an antenatal dose of RhIg",
+      "Impossible to determine without further testing"
+    ],
+    "answer": "C",
+    "explanation": "Because the patient has never been transfused or pregnant previously, she probably has not formed any atypical antibodies. Because she is Rh negative she would have received a dose of RhIg at 28 weeks (antenatal dose) if her prenatal antibody screen had been negative. Although technical error cannot be ruled out, it is far less likely than RhIg administration to be the cause."
+  },
+  {
+    "id": 1996,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "A patient’s serum contains a mixture of antibodies. One of the antibodies is identified as anti-D. Anti-Jkᵃ or anti-Fyᵃ and possibly another antibody are present. What technique(s) may be helpful to identify the other antibody(s)?",
+    "options": [
+      "Enzyme panel; select cell panel",
+      "Thiol reagents",
+      "Lowering the pH and increasing the incubation time",
+      "Using albumin as an enhancement medium in combination with selective adsorption"
+    ],
+    "answer": "A",
+    "explanation": "An enzyme panel would help to distinguish between anti-Jkᵃ (reaction enhanced) and anti-Fyᵃ (destroyed). Anti-D, however, would also be enhanced and may mask reactions that may distinguish another antibody. A select panel of cells negative for D may help to reveal an additional antibody or antibodies."
+  },
+  {
+    "id": 1997,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "An anti-M reacts strongly through all phases of testing. Which of the following techniques would not contribute to removing this reactivity so that more clinically significant antibodies may be revealed?",
+    "options": [
+      "Acidifying the serum",
+      "Prewarmed technique",
+      "Adsorption with homozygous cells",
+      "Testing with enzyme-treated RBCs"
+    ],
+    "answer": "A",
+    "explanation": "Lowering the pH will actually enhance reactivity of anti-M. Prewarming (anti-M is a cold-reacting antibody), cold adsorption with homozygous M cells, and testing the serum with enzyme-treated RBCs (destroys M antigens) are all techniques to remove reactivity of anti-M."
+  },
+  {
+    "id": 1998,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "The reactivity of an unknown antibody could be anti-Jkᵃ, but the antibody identification panel does not fit this pattern conclusively. Which of the following would not be effective in determining if the specificity is anti-Jkᵃ?",
+    "options": [
+      "Testing with enzyme-treated cells",
+      "Select panel of homozygous cells",
+      "Testing with 2-aminoethylisothiouronium bromide (AET)–treated cells",
+      "Increased incubation time"
+    ],
+    "answer": "C",
+    "explanation": "AET denatures Kell antigens and has no effect on Kidd antibodies. Because the detection of Kidd antibodies is subject to dosage effect, selection of cells homozygous for the Jkᵃ antigen (and longer incubation) would help to detect the presence of the corresponding antibody. Enzyme-treated RBCs would also react more strongly in the presence of Kidd antibodies."
+  },
+  {
+    "id": 1999,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "A cold-reacting antibody is found in the serum of a recently transfused patient and is suspected to be anti-I. The antibody identification panel shows reactions with all cells at room temperature, including the autocontrol. The reaction strength varies from 2+ to 4+. What procedure would help to distinguish this antibody from other cold-reacting antibodies?",
+    "options": [
+      "Autoadsorption technique",
+      "Neutralization using saliva",
+      "Autocontrol using ZZAP reagent-treated cells",
+      "Reaction with cord blood cells"
+    ],
+    "answer": "D",
+    "explanation": "Because RBCs contain variable amounts of I antigen, reactions with anti-I often vary in agglutination strength. However, because this patient was recently transfused, the variation in reaction strength may be the result of an antibody mixture. Although autoadsorption would remove anti-I, this procedure does not confirm the antibody specificity and can result in removal of other antibodies, as well. Cord blood cells express primarily i antigen with very little I antigen. Anti-I would react weakly or negatively with cord RBCs. ZZAP removes IgG antibodies from RBCs. Because anti-I is IgM, the use of ZZAP would not be of value."
+  },
+  {
+    "id": 2000,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "An antibody identification panel reveals the presence of anti-Leᵇ and a possible second specificity. Saliva from which person would best neutralize the Leᵇ antibody? {{table}}",
+    "options": [
+      "Lewis: Le; ABO: H; Secretor: sese",
+      "Lewis: Le; ABO: hh; Secretor: Se",
+      "Lewis: Le; ABO: H; Secretor: Se",
+      "Lewis: lele; ABO: hh; Secretor: sese"
+    ],
+    "answer": "C",
+    "explanation": "Lewis antibodies are usually not clinically significant but may interfere with testing for clinically significant antibodies. Lewis antibodies are most easily removed by neutralizing them with soluble Lewis substance. Lewis antigens are secreted into saliva and plasma and are adsorbed onto RBCs. Leᵇ substance is made by adding an L-fucose to both the terminal and next to last sugar residue on the type 1 precursor chain. This requires the Le, H, and Se genes. Because some samples of anti-Leᵇ react only with group O or A₂ RBCs, neutralization is best achieved if the saliva comes from a person who is group O.",
+    "table": {
+      "rows": [
+        [
+          "Choice",
+          "Lewis",
+          "ABO",
+          "Secretor"
+        ],
+        [
+          "A",
+          "Le",
+          "H",
+          "sese"
+        ],
+        [
+          "B",
+          "Le",
+          "hh",
+          "Se"
+        ],
+        [
+          "C",
+          "Le",
+          "H",
+          "Se"
+        ],
+        [
+          "D",
+          "lele",
+          "hh",
+          "sese"
+        ]
+      ],
+      "note": "Genes carried by the person who supplies the saliva."
+    }
+  },
+  {
+    "id": 2001,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "The automated blood bank analyzer does not detect weak forms of D antigen. Why would running type and screens on the analyzer prevent a patient with a weak D phenotype from forming anti-D?",
+    "options": [
+      "Weak D persons cannot form anti-D",
+      "The analyzer would show the sample as Rh negative; the patient would receive Rh-negative blood",
+      "The analyzer would show the sample as Rh positive; the patient would receive Rh-positive blood",
+      "A and C"
+    ],
+    "answer": "B",
+    "explanation": "The automated analyzer would result the patient with a weak D phenotype as Rh negative, and if blood were needed, the patient would receive Rh-negative blood."
+  },
+  {
+    "id": 2002,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "A cord blood workup was ordered on baby boy Jones. The mother is O negative. Results on the baby are as follows: {{table}} The test for weak D on the baby was positive at the AHG phase. Is the mother an RhIg candidate?",
+    "options": [
+      "No, the baby is Rh positive",
+      "Yes, the baby’s Rh type cannot be determined because of the positive DAT result",
+      "No, the baby is Rh negative",
+      "Yes, the mother is Rh negative"
+    ],
+    "answer": "B",
+    "explanation": "The baby forward types as an A, and the mother is O negative. It is possible that anti- A,B from the mother is attaching to the baby’s RBCs, causing a positive DAT result. In the presence of a positive DAT, a weak test for D is not valid. Therefore, the baby’s Rh type is unknown, and the mother would be a candidate for RhIg.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "Anti-A,B",
+          "Anti-D",
+          "DAT (poly)"
+        ],
+        [
+          "Result",
+          "4+",
+          "0",
+          "4+",
+          "0",
+          "2+"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 2003,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "RBCs from a recently transfused patient were positive on DAT when tested with anti-IgG. Screen cells and a panel performed on a patient’s serum showed very weak reactions with inconclusive results. What procedure could help to identify the antibody?",
+    "options": [
+      "Elution followed by a panel on the eluate",
+      "Adsorption followed by a panel on the adsorbed serum",
+      "Enzyme panel",
+      "Antigen typing the patient’s RBCs"
+    ],
+    "answer": "A",
+    "explanation": "If the RBCs show a positive DAT result, then IgG antibody has coated incompatible, antigen-positive RBCs. If screening cells and panel cells show missing or weak reactions, most of the antibody is on the RBCs and would need to be eluted before it can be detected. An elution procedure followed by a panel performed on the eluate would help to identify the antibody."
+  },
+  {
+    "id": 2004,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "A patient types as O positive. All three screening cells and RBCs from two O-positive donor units show agglutination after incubation at 37°C and increase in reactivity at the IAT phase of testing. What action should be taken next?",
+    "options": [
+      "Perform an autocontrol and DAT on the patient",
+      "Perform an enzyme panel",
+      "Perform an elution",
+      "Choose another 2 units and repeat crossmatching"
+    ],
+    "answer": "A",
+    "explanation": "All screening cells and all units are positive at both 37°C and the IAT phase. This indicates the possibility of a high-frequency alloantibody or a warm autoantibody. An autocontrol would help make this distinction. A positive autocontrol indicates an autoantibody is present; a negative autocontrol and positive screen cells indicate an alloantibody. A DAT would be performed to determine if an antibody has coated the patient’s RBCs and is directed against screening cells and donor cells."
+  },
+  {
+    "id": 2005,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "Four units of blood are ordered for a patient. Blood bank records are checked and indicate that 5 years ago this patient had an anti-Jkᵇ. What is the next course of action?",
+    "options": [
+      "Antigen type units for the Jkᵇ antigen, and only crossmatch units positive for Jkᵇ",
+      "Antigen type units for the Jkᵇ antigen, and only crossmatch units negative for Jkᵇ",
+      "Randomly pull 4 units of blood that are ABO compatible, and perform crossmatching",
+      "Perform IS crossmatching on 4 Jkᵇ-negative units"
+    ],
+    "answer": "B",
+    "explanation": "A patient with a history of a significant antibody, such as anti-Jkᵇ, must receive blood that has been completely crossmatched and is negative for the corresponding antigen; otherwise, an anamnestic reaction may occur with subsequent lysis of donor cells."
+  },
+  {
+    "id": 2006,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "A 56-year-old patient diagnosed with colon cancer demonstrates a positive antibody screen in all three screen cells at the AHG phase. The panel study shows 10 cells as positive as well as the autocontrol at the AHG phase. The reactions varied from 1+ to 3+. This patient had a history of receiving 2 units of blood approximately 1 month ago. What should be done next?",
+    "options": [
+      "Perform a DAT on patient cells",
+      "Perform an autoadsorption",
+      "Perform an alloadsorption",
+      "Issue O-negative cells"
+    ],
+    "answer": "C",
+    "explanation": "In this situation, an allogeneic adsorption must be performed to adsorb out the autoantibody and leave potential alloantibodies in the patient’s serum that will need to be identified before transfusion of blood to the patient. An autoadsorption cannot be performed because any alloantibodies would be absorbed by circulating donor cells present from the previous month."
+  },
+  {
+    "id": 2007,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "A 33-year-old maternity patient has blood drawn for a type and screen at 36 weeks’ pregnancy. The following results are found on the automated blood bank analyzer: {{table}} The reference laboratory identified anti-P₁ in the patient plasma by using enzyme techniques. How could the ABO discrepancy be solved?",
+    "options": [
+      "Wash the patient’s RBCs, and repeat the forward grouping",
+      "Test the patient’s plasma against A₂ cells",
+      "Warm the patient’s plasma at 37°C for 10 minutes, and repeat the reverse grouping",
+      "Treat the A₁ cells with DTT, and repeat the reverse grouping"
+    ],
+    "answer": "C",
+    "explanation": "Anti-P₁ is a cold-reacting antibody. Warming the plasma at 37°C will dissipate the antibody, preventing its reactivity with P₁ antigen on the A₁ cells.",
+    "table": {
+      "rows": [
+        [
+          "",
+          "Anti-A",
+          "Anti-B",
+          "Anti-A,B",
+          "Anti-D",
+          "A₁ cells",
+          "B cells"
+        ],
+        [
+          "Result",
+          "3+",
+          "0",
+          "4+",
+          "4+",
+          "2+",
+          "4+"
+        ],
+        [
+          "",
+          "SC I",
+          "SC II",
+          "SC III",
+          "A₁ lectin",
+          "",
+          ""
+        ],
+        [
+          "Result",
+          "0",
+          "0",
+          "0",
+          "3+",
+          "",
+          ""
+        ]
+      ]
+    }
+  },
+  {
+    "id": 2008,
+    "section": "Immunohematology Problem-Solving",
+    "chapter": "Blood Banking",
+    "question": "An O-negative mother with no record of any previous pregnancies gives birth to her first child, a B-positive baby. The baby’s DAT is weakly positive, and the saline control is negative. The antibody screen is also negative. The baby appears healthy but after 2 days develops mild jaundice, which is treated with phototherapy. After 4 days in the hospital, the baby goes home, without complications. What is the most likely explanation for the weakly positive DAT result?",
+    "options": [
+      "Technical error",
+      "A low-titer anti-D",
+      "Immune anti-B from the mother",
+      "A maternal antibody against a low-incidence antigen"
+    ],
+    "answer": "C",
+    "explanation": "In this case, the maternal anti-A,B is probably coating the infant’s B cells, causing a positive DAT and jaundice. Anti-A,B from an O person is a single entity that cannot be separated. It is IgG and can cross the placenta. This antibody may attach to A, B, or AB RBCs."
   }
 ];
